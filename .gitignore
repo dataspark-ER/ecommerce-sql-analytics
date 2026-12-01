@@ -1,5 +1,4 @@
-# Local Power BI model/report files and temporary exports
-*.pbix
+# Local Power BI template files and temporary exports
 *.pbit
 *.tmp
 *.log

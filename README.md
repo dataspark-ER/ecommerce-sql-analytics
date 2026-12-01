@@ -55,6 +55,7 @@ See [`analysis_queries.sql`](analysis_queries.sql) for 32 commented analysis que
 - `data/*.csv` — generated project dataset
 - `generate_dataset.py` — reproducible dataset generator
 - `Ecommerce_SQL_Analytics_Project_Report_Final.docx` — project report and findings
+- `Ecommerce_SQL_Analytics_Dashboard.pbix` — Power BI report with revenue, order status, and product category visuals
 - `schema.sql` — PostgreSQL schema reference
 
 ## Reproduce the dataset
