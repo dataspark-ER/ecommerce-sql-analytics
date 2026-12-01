@@ -1,0 +1,17 @@
+# Local Power BI model/report files and temporary exports
+*.pbix
+*.pbit
+*.tmp
+*.log
+
+# Python local artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

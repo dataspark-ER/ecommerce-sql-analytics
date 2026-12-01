@@ -1,0 +1,1501 @@
+product_id,product_name,category,subcategory,brand,unit_price,stock_quantity,product_status
+1,BluePeak Menswear 0001,Fashion,Menswear,Cedar & Clay,2755.87,473,Active
+2,Everyday Co Fiction 0002,Books,Fiction,Urban Loom,378.64,89,Active
+3,Urban Loom Accessories 0003,Fashion,Accessories,Stride,4542.84,225,Active
+4,Mango Tree Outdoor 0004,Sports & Outdoors,Outdoor,Urban Loom,12226.23,415,Active
+5,Stride Fiction 0005,Books,Fiction,Cedar & Clay,781.66,326,Active
+6,Good Earthworks Fitness 0006,Sports & Outdoors,Fitness,Good Earthworks,4335.96,126,Active
+7,BluePeak Footwear 0007,Fashion,Footwear,Paperplane,8869.35,250,Active
+8,Northstar Haircare 0008,Beauty,Haircare,Mango Tree,1832.78,228,Active
+9,Stride Footwear 0009,Fashion,Footwear,Nova Home,5965.05,321,Active
+10,Northstar Learning 0010,Books,Learning,Everyday Co,704.31,490,Active
+11,Craftline Computers 0011,Electronics,Computers,Mango Tree,17778.23,89,Active
+12,BluePeak Personal Care 0012,Beauty,Personal Care,Northstar,2179.2,241,Active
+13,Stride Haircare 0013,Beauty,Haircare,Cedar & Clay,841.29,440,Active
+14,Stride Smart Home 0014,Electronics,Smart Home,Everyday Co,6986.23,147,Active
+15,Mango Tree Small Appliances 0015,Home & Kitchen,Small Appliances,Nova Home,13194.36,116,Active
+16,Stride Fitness 0016,Sports & Outdoors,Fitness,Nova Home,5536.72,177,Active
+17,Northstar Womenswear 0017,Fashion,Womenswear,Mango Tree,3840.19,476,Active
+18,Pulse Fiction 0018,Books,Fiction,Good Earthworks,669.2,438,Active
+19,Stride Storage 0019,Home & Kitchen,Storage,BluePeak,1195.39,6,Active
+20,Mango Tree Fiction 0020,Books,Fiction,BluePeak,927.57,271,Active
+21,Mango Tree Audio 0021,Electronics,Audio,Urban Loom,12119.42,38,Active
+22,Mango Tree Small Appliances 0022,Home & Kitchen,Small Appliances,Cedar & Clay,2614.04,120,Active
+23,Good Earthworks Womenswear 0023,Fashion,Womenswear,Craftline,8597.0,490,Active
+24,Pulse Fitness 0024,Sports & Outdoors,Fitness,Stride,11646.76,271,Discontinued
+25,Good Earthworks Computers 0025,Electronics,Computers,Paperplane,79632.54,457,Discontinued
+26,Good Earthworks Children 0026,Books,Children,Craftline,223.96,351,Active
+27,Everyday Co Learning 0027,Books,Learning,Craftline,241.28,183,Active
+28,Good Earthworks Accessories 0028,Fashion,Accessories,Paperplane,399.62,417,Active
+29,Nova Home Yoga 0029,Sports & Outdoors,Yoga,Paperplane,773.53,449,Active
+30,Nova Home Cookware 0030,Home & Kitchen,Cookware,Stride,4693.79,72,Active
+31,BluePeak Haircare 0031,Beauty,Haircare,Everyday Co,298.04,14,Active
+32,Nova Home Learning 0032,Books,Learning,Northstar,1796.86,71,Active
+33,Urban Loom Haircare 0033,Beauty,Haircare,Mango Tree,2892.76,160,Active
+34,Cedar & Clay Personal Care 0034,Beauty,Personal Care,Paperplane,2228.57,479,Active
+35,Stride Personal Care 0035,Beauty,Personal Care,BluePeak,2318.24,177,Active
+36,Cedar & Clay Outdoor 0036,Sports & Outdoors,Outdoor,Mango Tree,14262.64,107,Active
+37,Northstar Yoga 0037,Sports & Outdoors,Yoga,BluePeak,2900.37,274,Active
+38,Stride Audio 0038,Electronics,Audio,Mango Tree,4893.99,455,Active
+39,Good Earthworks Footwear 0039,Fashion,Footwear,Paperplane,2803.85,327,Active
+40,Urban Loom Fitness 0040,Sports & Outdoors,Fitness,BluePeak,5991.31,35,Active
+41,Paperplane Skincare 0041,Beauty,Skincare,Nova Home,2603.18,38,Active
+42,Northstar Children 0042,Books,Children,Cedar & Clay,155.68,82,Active
+43,Northstar Haircare 0043,Beauty,Haircare,Mango Tree,1918.73,393,Active
+44,Nova Home Yoga 0044,Sports & Outdoors,Yoga,Pulse,1106.24,292,Active
+45,Everyday Co Learning 0045,Books,Learning,Everyday Co,1847.51,380,Active
+46,Paperplane Learning 0046,Books,Learning,Cedar & Clay,1982.29,364,Active
+47,Everyday Co Learning 0047,Books,Learning,Craftline,991.61,286,Active
+48,BluePeak Cookware 0048,Home & Kitchen,Cookware,Good Earthworks,7834.85,327,Active
+49,Cedar & Clay Mobile Accessories 0049,Electronics,Mobile Accessories,Mango Tree,735.32,185,Active
+50,Cedar & Clay Menswear 0050,Fashion,Menswear,Mango Tree,4766.36,499,Active
+51,Pulse Small Appliances 0051,Home & Kitchen,Small Appliances,Mango Tree,3775.61,209,Active
+52,Craftline Mobile Accessories 0052,Electronics,Mobile Accessories,Urban Loom,3779.17,284,Active
+53,Cedar & Clay Personal Care 0053,Beauty,Personal Care,Northstar,1245.97,437,Active
+54,Everyday Co Fitness 0054,Sports & Outdoors,Fitness,Craftline,5468.0,119,Active
+55,Good Earthworks Yoga 0055,Sports & Outdoors,Yoga,Pulse,4334.3,271,Active
+56,Nova Home Accessories 0056,Fashion,Accessories,Mango Tree,339.89,467,Active
+57,Cedar & Clay Accessories 0057,Fashion,Accessories,Pulse,2232.37,355,Active
+58,BluePeak Fitness 0058,Sports & Outdoors,Fitness,Craftline,5135.13,376,Active
+59,Mango Tree Menswear 0059,Fashion,Menswear,Stride,1132.16,421,Active
+60,Mango Tree Skincare 0060,Beauty,Skincare,Stride,3078.72,345,Active
+61,Stride Haircare 0061,Beauty,Haircare,Nova Home,2553.87,70,Active
+62,BluePeak Menswear 0062,Fashion,Menswear,Everyday Co,3648.58,224,Active
+63,Northstar Womenswear 0063,Fashion,Womenswear,Paperplane,7535.78,235,Discontinued
+64,Urban Loom Smart Home 0064,Electronics,Smart Home,Northstar,7954.29,156,Active
+65,Everyday Co Footwear 0065,Fashion,Footwear,Nova Home,10731.31,0,Active
+66,Everyday Co Storage 0066,Home & Kitchen,Storage,Good Earthworks,463.73,359,Active
+67,Mango Tree Computers 0067,Electronics,Computers,Good Earthworks,53073.8,131,Active
+68,Urban Loom Storage 0068,Home & Kitchen,Storage,Stride,2623.06,92,Active
+69,Stride Small Appliances 0069,Home & Kitchen,Small Appliances,Cedar & Clay,4451.93,474,Active
+70,Cedar & Clay Fitness 0070,Sports & Outdoors,Fitness,Stride,665.35,354,Active
+71,Northstar Small Appliances 0071,Home & Kitchen,Small Appliances,Paperplane,10331.6,436,Active
+72,Paperplane Skincare 0072,Beauty,Skincare,Pulse,3804.01,141,Active
+73,Stride Smart Home 0073,Electronics,Smart Home,Cedar & Clay,10614.99,223,Active
+74,Paperplane Footwear 0074,Fashion,Footwear,Everyday Co,6499.49,363,Active
+75,Cedar & Clay Fiction 0075,Books,Fiction,Paperplane,111.26,426,Active
+76,Craftline Children 0076,Books,Children,Good Earthworks,549.25,337,Active
+77,Everyday Co Outdoor 0077,Sports & Outdoors,Outdoor,Northstar,10159.41,90,Active
+78,Craftline Haircare 0078,Beauty,Haircare,Urban Loom,2167.82,57,Active
+79,Good Earthworks Accessories 0079,Fashion,Accessories,Cedar & Clay,2459.57,479,Active
+80,Northstar Children 0080,Books,Children,Everyday Co,404.04,475,Active
+81,Urban Loom Haircare 0081,Beauty,Haircare,Northstar,339.45,340,Active
+82,Mango Tree Home Decor 0082,Home & Kitchen,Home Decor,Everyday Co,4127.09,355,Active
+83,Stride Cookware 0083,Home & Kitchen,Cookware,Good Earthworks,8761.21,253,Active
+84,Cedar & Clay Smart Home 0084,Electronics,Smart Home,Craftline,1562.97,328,Active
+85,BluePeak Outdoor 0085,Sports & Outdoors,Outdoor,Stride,4951.38,475,Active
+86,Pulse Computers 0086,Electronics,Computers,Pulse,27862.22,312,Active
+87,Mango Tree Children 0087,Books,Children,Mango Tree,320.11,455,Active
+88,Good Earthworks Fiction 0088,Books,Fiction,Everyday Co,412.88,291,Active
+89,Cedar & Clay Yoga 0089,Sports & Outdoors,Yoga,Good Earthworks,3740.98,500,Active
+90,Urban Loom Learning 0090,Books,Learning,Good Earthworks,586.45,464,Active
+91,Good Earthworks Outdoor 0091,Sports & Outdoors,Outdoor,Pulse,8740.33,482,Active
+92,Nova Home Cookware 0092,Home & Kitchen,Cookware,Stride,353.83,57,Active
+93,Mango Tree Accessories 0093,Fashion,Accessories,Paperplane,1690.29,193,Active
+94,Pulse Cookware 0094,Home & Kitchen,Cookware,Paperplane,7710.74,107,Active
+95,Everyday Co Mobile Accessories 0095,Electronics,Mobile Accessories,Everyday Co,2855.42,171,Active
+96,Nova Home Womenswear 0096,Fashion,Womenswear,Good Earthworks,7039.95,107,Active
+97,Nova Home Learning 0097,Books,Learning,Mango Tree,924.89,70,Active
+98,Northstar Womenswear 0098,Fashion,Womenswear,Everyday Co,6234.56,326,Active
+99,Mango Tree Haircare 0099,Beauty,Haircare,Cedar & Clay,2927.32,317,Active
+100,Stride Footwear 0100,Fashion,Footwear,Cedar & Clay,5623.15,71,Active
+101,Northstar Cookware 0101,Home & Kitchen,Cookware,Mango Tree,2772.51,111,Active
+102,Craftline Home Decor 0102,Home & Kitchen,Home Decor,Stride,4468.57,79,Active
+103,Good Earthworks Learning 0103,Books,Learning,Urban Loom,1100.28,410,Active
+104,Stride Children 0104,Books,Children,Northstar,1119.44,79,Active
+105,Mango Tree Small Appliances 0105,Home & Kitchen,Small Appliances,Urban Loom,3228.31,157,Active
+106,Nova Home Personal Care 0106,Beauty,Personal Care,Urban Loom,1344.97,170,Active
+107,Pulse Audio 0107,Electronics,Audio,Good Earthworks,11429.93,378,Active
+108,Paperplane Womenswear 0108,Fashion,Womenswear,Urban Loom,3471.26,296,Active
+109,Cedar & Clay Mobile Accessories 0109,Electronics,Mobile Accessories,Craftline,1617.26,237,Active
+110,Craftline Storage 0110,Home & Kitchen,Storage,Pulse,773.73,269,Active
+111,Northstar Fiction 0111,Books,Fiction,Good Earthworks,570.14,301,Active
+112,Good Earthworks Small Appliances 0112,Home & Kitchen,Small Appliances,Urban Loom,7504.99,26,Active
+113,Cedar & Clay Storage 0113,Home & Kitchen,Storage,Pulse,2771.7,149,Active
+114,Northstar Skincare 0114,Beauty,Skincare,Craftline,988.37,74,Discontinued
+115,BluePeak Outdoor 0115,Sports & Outdoors,Outdoor,BluePeak,1049.31,276,Active
+116,Mango Tree Smart Home 0116,Electronics,Smart Home,Urban Loom,4134.11,24,Active
+117,Pulse Fitness 0117,Sports & Outdoors,Fitness,Northstar,7684.39,140,Active
+118,Paperplane Fiction 0118,Books,Fiction,Stride,349.01,459,Active
+119,Pulse Outdoor 0119,Sports & Outdoors,Outdoor,Paperplane,12464.89,227,Active
+120,Paperplane Fitness 0120,Sports & Outdoors,Fitness,BluePeak,3260.36,20,Active
+121,Good Earthworks Learning 0121,Books,Learning,Northstar,1040.07,412,Active
+122,Good Earthworks Audio 0122,Electronics,Audio,Craftline,10680.34,117,Active
+123,Northstar Mobile Accessories 0123,Electronics,Mobile Accessories,Pulse,1148.25,320,Active
+124,Paperplane Fitness 0124,Sports & Outdoors,Fitness,Paperplane,6350.25,126,Active
+125,Urban Loom Smart Home 0125,Electronics,Smart Home,Pulse,11863.01,185,Active
+126,Everyday Co Smart Home 0126,Electronics,Smart Home,Paperplane,2413.24,437,Active
+127,Cedar & Clay Haircare 0127,Beauty,Haircare,Nova Home,1825.24,240,Active
+128,Craftline Personal Care 0128,Beauty,Personal Care,Good Earthworks,1047.91,258,Discontinued
+129,Paperplane Yoga 0129,Sports & Outdoors,Yoga,Urban Loom,2270.97,176,Active
+130,Mango Tree Personal Care 0130,Beauty,Personal Care,BluePeak,1878.17,174,Active
+131,BluePeak Womenswear 0131,Fashion,Womenswear,Good Earthworks,3349.52,356,Active
+132,Mango Tree Haircare 0132,Beauty,Haircare,Nova Home,172.65,387,Active
+133,Paperplane Children 0133,Books,Children,Northstar,1796.01,484,Active
+134,Good Earthworks Fitness 0134,Sports & Outdoors,Fitness,Everyday Co,11393.4,367,Active
+135,Craftline Home Decor 0135,Home & Kitchen,Home Decor,Paperplane,5277.17,403,Active
+136,Mango Tree Personal Care 0136,Beauty,Personal Care,Northstar,1987.47,188,Active
+137,Everyday Co Womenswear 0137,Fashion,Womenswear,Northstar,3009.93,488,Active
+138,Good Earthworks Mobile Accessories 0138,Electronics,Mobile Accessories,Urban Loom,494.7,126,Active
+139,Urban Loom Accessories 0139,Fashion,Accessories,Paperplane,3223.15,461,Active
+140,Everyday Co Mobile Accessories 0140,Electronics,Mobile Accessories,Urban Loom,2291.91,52,Discontinued
+141,Stride Menswear 0141,Fashion,Menswear,Mango Tree,6970.76,209,Active
+142,Nova Home Fiction 0142,Books,Fiction,Northstar,886.86,442,Active
+143,Nova Home Storage 0143,Home & Kitchen,Storage,Urban Loom,1237.69,56,Active
+144,Paperplane Learning 0144,Books,Learning,Pulse,183.53,13,Active
+145,Good Earthworks Womenswear 0145,Fashion,Womenswear,Mango Tree,4474.29,322,Active
+146,Pulse Smart Home 0146,Electronics,Smart Home,Cedar & Clay,9842.61,489,Active
+147,Stride Womenswear 0147,Fashion,Womenswear,Paperplane,1910.79,184,Active
+148,Everyday Co Skincare 0148,Beauty,Skincare,Nova Home,3700.6,5,Active
+149,Everyday Co Skincare 0149,Beauty,Skincare,Stride,4322.23,154,Active
+150,Paperplane Fitness 0150,Sports & Outdoors,Fitness,Everyday Co,413.25,324,Active
+151,Pulse Skincare 0151,Beauty,Skincare,Northstar,3416.65,362,Active
+152,Stride Yoga 0152,Sports & Outdoors,Yoga,Mango Tree,1813.06,99,Active
+153,Good Earthworks Home Decor 0153,Home & Kitchen,Home Decor,Paperplane,2565.71,335,Active
+154,Northstar Smart Home 0154,Electronics,Smart Home,Everyday Co,3569.82,138,Active
+155,Paperplane Small Appliances 0155,Home & Kitchen,Small Appliances,Cedar & Clay,9809.57,45,Active
+156,Mango Tree Skincare 0156,Beauty,Skincare,Cedar & Clay,3288.23,63,Active
+157,Stride Footwear 0157,Fashion,Footwear,Northstar,10654.01,102,Active
+158,Good Earthworks Accessories 0158,Fashion,Accessories,Northstar,4984.29,10,Active
+159,Good Earthworks Fiction 0159,Books,Fiction,Good Earthworks,607.19,127,Active
+160,BluePeak Small Appliances 0160,Home & Kitchen,Small Appliances,Cedar & Clay,12628.15,160,Active
+161,Paperplane Cookware 0161,Home & Kitchen,Cookware,Craftline,8185.93,334,Active
+162,Stride Home Decor 0162,Home & Kitchen,Home Decor,BluePeak,2404.07,441,Active
+163,Northstar Haircare 0163,Beauty,Haircare,Nova Home,733.64,386,Active
+164,Urban Loom Personal Care 0164,Beauty,Personal Care,Cedar & Clay,2131.96,296,Discontinued
+165,Craftline Storage 0165,Home & Kitchen,Storage,Urban Loom,2193.32,455,Active
+166,Cedar & Clay Footwear 0166,Fashion,Footwear,BluePeak,5639.28,385,Discontinued
+167,Northstar Computers 0167,Electronics,Computers,Pulse,72063.58,45,Active
+168,Pulse Smart Home 0168,Electronics,Smart Home,Everyday Co,2034.71,200,Active
+169,Paperplane Small Appliances 0169,Home & Kitchen,Small Appliances,Pulse,17997.1,198,Active
+170,Stride Outdoor 0170,Sports & Outdoors,Outdoor,Mango Tree,11603.41,27,Active
+171,Mango Tree Learning 0171,Books,Learning,Stride,1946.59,129,Active
+172,Pulse Footwear 0172,Fashion,Footwear,Everyday Co,5696.3,2,Active
+173,Good Earthworks Audio 0173,Electronics,Audio,Everyday Co,17162.94,182,Active
+174,Pulse Mobile Accessories 0174,Electronics,Mobile Accessories,Stride,2747.77,73,Active
+175,Stride Yoga 0175,Sports & Outdoors,Yoga,Stride,411.73,283,Active
+176,Cedar & Clay Personal Care 0176,Beauty,Personal Care,Good Earthworks,1471.85,186,Active
+177,Northstar Learning 0177,Books,Learning,Urban Loom,424.99,48,Active
+178,Good Earthworks Mobile Accessories 0178,Electronics,Mobile Accessories,Craftline,3939.02,108,Active
+179,Cedar & Clay Learning 0179,Books,Learning,Northstar,1585.09,56,Active
+180,Pulse Fiction 0180,Books,Fiction,Paperplane,909.23,3,Active
+181,Pulse Footwear 0181,Fashion,Footwear,Nova Home,5011.13,155,Active
+182,Mango Tree Outdoor 0182,Sports & Outdoors,Outdoor,Nova Home,16829.24,420,Active
+183,BluePeak Fitness 0183,Sports & Outdoors,Fitness,Mango Tree,7547.82,478,Active
+184,Everyday Co Footwear 0184,Fashion,Footwear,BluePeak,8158.64,39,Active
+185,BluePeak Menswear 0185,Fashion,Menswear,Pulse,5517.99,495,Active
+186,Stride Accessories 0186,Fashion,Accessories,BluePeak,1385.8,488,Active
+187,Good Earthworks Menswear 0187,Fashion,Menswear,Pulse,2076.27,115,Active
+188,Everyday Co Small Appliances 0188,Home & Kitchen,Small Appliances,Urban Loom,4825.91,230,Active
+189,Everyday Co Outdoor 0189,Sports & Outdoors,Outdoor,Paperplane,10214.18,187,Active
+190,Stride Fiction 0190,Books,Fiction,Cedar & Clay,247.0,229,Active
+191,Urban Loom Fitness 0191,Sports & Outdoors,Fitness,Everyday Co,7552.52,428,Active
+192,Craftline Footwear 0192,Fashion,Footwear,BluePeak,4133.03,426,Active
+193,Nova Home Womenswear 0193,Fashion,Womenswear,Northstar,8375.43,249,Active
+194,Stride Computers 0194,Electronics,Computers,Stride,7141.51,459,Active
+195,Good Earthworks Computers 0195,Electronics,Computers,Mango Tree,9763.64,374,Active
+196,Stride Home Decor 0196,Home & Kitchen,Home Decor,Everyday Co,3076.03,357,Active
+197,Mango Tree Mobile Accessories 0197,Electronics,Mobile Accessories,Northstar,2574.36,201,Active
+198,Urban Loom Smart Home 0198,Electronics,Smart Home,Northstar,2998.67,95,Active
+199,Paperplane Fiction 0199,Books,Fiction,Good Earthworks,471.22,77,Active
+200,Pulse Outdoor 0200,Sports & Outdoors,Outdoor,Urban Loom,10406.92,226,Active
+201,Craftline Yoga 0201,Sports & Outdoors,Yoga,Mango Tree,4167.76,460,Discontinued
+202,Everyday Co Smart Home 0202,Electronics,Smart Home,Mango Tree,9443.62,474,Active
+203,Cedar & Clay Audio 0203,Electronics,Audio,Pulse,2356.91,276,Discontinued
+204,Stride Fiction 0204,Books,Fiction,Cedar & Clay,638.47,151,Active
+205,BluePeak Footwear 0205,Fashion,Footwear,Northstar,7260.8,43,Active
+206,Mango Tree Yoga 0206,Sports & Outdoors,Yoga,Cedar & Clay,4222.15,469,Active
+207,Cedar & Clay Skincare 0207,Beauty,Skincare,Craftline,2055.32,300,Active
+208,Everyday Co Fiction 0208,Books,Fiction,Mango Tree,424.59,169,Active
+209,Cedar & Clay Accessories 0209,Fashion,Accessories,Pulse,1858.06,190,Active
+210,Stride Footwear 0210,Fashion,Footwear,BluePeak,6759.22,334,Active
+211,Everyday Co Home Decor 0211,Home & Kitchen,Home Decor,Northstar,5191.59,76,Active
+212,Nova Home Skincare 0212,Beauty,Skincare,Northstar,3798.5,392,Active
+213,Nova Home Menswear 0213,Fashion,Menswear,Nova Home,2211.91,267,Active
+214,Everyday Co Womenswear 0214,Fashion,Womenswear,Stride,6204.91,62,Active
+215,Stride Menswear 0215,Fashion,Menswear,Craftline,5267.53,349,Active
+216,Mango Tree Mobile Accessories 0216,Electronics,Mobile Accessories,Good Earthworks,935.22,417,Discontinued
+217,Urban Loom Womenswear 0217,Fashion,Womenswear,Paperplane,6051.52,91,Active
+218,Everyday Co Mobile Accessories 0218,Electronics,Mobile Accessories,Northstar,3210.61,345,Active
+219,Good Earthworks Womenswear 0219,Fashion,Womenswear,Nova Home,1246.87,182,Discontinued
+220,Mango Tree Children 0220,Books,Children,BluePeak,362.94,146,Active
+221,Paperplane Learning 0221,Books,Learning,BluePeak,493.34,242,Active
+222,Northstar Storage 0222,Home & Kitchen,Storage,Good Earthworks,560.82,496,Active
+223,Mango Tree Storage 0223,Home & Kitchen,Storage,Paperplane,719.9,350,Active
+224,Good Earthworks Yoga 0224,Sports & Outdoors,Yoga,Stride,2003.96,59,Active
+225,Craftline Smart Home 0225,Electronics,Smart Home,Urban Loom,8903.67,69,Active
+226,Stride Haircare 0226,Beauty,Haircare,Urban Loom,2535.52,251,Active
+227,Nova Home Womenswear 0227,Fashion,Womenswear,Pulse,5263.87,69,Active
+228,Northstar Yoga 0228,Sports & Outdoors,Yoga,Mango Tree,2944.34,224,Active
+229,Northstar Storage 0229,Home & Kitchen,Storage,Good Earthworks,2493.22,64,Active
+230,Pulse Personal Care 0230,Beauty,Personal Care,Stride,544.69,288,Active
+231,BluePeak Fiction 0231,Books,Fiction,Mango Tree,321.36,38,Active
+232,Good Earthworks Learning 0232,Books,Learning,Urban Loom,1081.21,214,Active
+233,Northstar Accessories 0233,Fashion,Accessories,Nova Home,4903.08,315,Active
+234,Nova Home Children 0234,Books,Children,Mango Tree,957.3,242,Active
+235,Stride Accessories 0235,Fashion,Accessories,Urban Loom,972.47,133,Active
+236,BluePeak Children 0236,Books,Children,Pulse,870.58,249,Active
+237,Everyday Co Fiction 0237,Books,Fiction,Urban Loom,418.18,442,Active
+238,BluePeak Mobile Accessories 0238,Electronics,Mobile Accessories,Stride,2731.33,198,Active
+239,Craftline Small Appliances 0239,Home & Kitchen,Small Appliances,Cedar & Clay,5814.43,236,Active
+240,Cedar & Clay Small Appliances 0240,Home & Kitchen,Small Appliances,BluePeak,17135.09,325,Active
+241,Mango Tree Yoga 0241,Sports & Outdoors,Yoga,Nova Home,1554.68,195,Active
+242,Paperplane Yoga 0242,Sports & Outdoors,Yoga,Good Earthworks,2871.01,7,Active
+243,Paperplane Audio 0243,Electronics,Audio,Mango Tree,17723.4,316,Active
+244,BluePeak Cookware 0244,Home & Kitchen,Cookware,Good Earthworks,7762.87,3,Active
+245,Craftline Skincare 0245,Beauty,Skincare,Nova Home,2565.59,411,Active
+246,Good Earthworks Storage 0246,Home & Kitchen,Storage,Craftline,1788.82,327,Active
+247,Cedar & Clay Footwear 0247,Fashion,Footwear,Mango Tree,10328.2,203,Active
+248,Craftline Fiction 0248,Books,Fiction,Northstar,983.27,446,Active
+249,Nova Home Home Decor 0249,Home & Kitchen,Home Decor,Urban Loom,2408.58,387,Active
+250,Northstar Smart Home 0250,Electronics,Smart Home,Mango Tree,1422.21,155,Active
+251,Northstar Yoga 0251,Sports & Outdoors,Yoga,Mango Tree,3045.8,373,Active
+252,Everyday Co Skincare 0252,Beauty,Skincare,Northstar,932.82,163,Active
+253,Paperplane Accessories 0253,Fashion,Accessories,Pulse,3088.17,379,Active
+254,Craftline Fiction 0254,Books,Fiction,Cedar & Clay,316.42,49,Active
+255,Stride Accessories 0255,Fashion,Accessories,Paperplane,2303.41,297,Active
+256,Paperplane Home Decor 0256,Home & Kitchen,Home Decor,Nova Home,2688.94,106,Active
+257,Everyday Co Storage 0257,Home & Kitchen,Storage,Good Earthworks,1982.56,105,Active
+258,Nova Home Haircare 0258,Beauty,Haircare,Everyday Co,2035.08,86,Active
+259,Good Earthworks Yoga 0259,Sports & Outdoors,Yoga,BluePeak,4647.64,407,Active
+260,Stride Fiction 0260,Books,Fiction,Mango Tree,639.03,479,Active
+261,BluePeak Fitness 0261,Sports & Outdoors,Fitness,Cedar & Clay,9725.49,196,Active
+262,Nova Home Fiction 0262,Books,Fiction,Nova Home,923.33,21,Active
+263,Northstar Home Decor 0263,Home & Kitchen,Home Decor,Mango Tree,5943.28,402,Active
+264,Mango Tree Smart Home 0264,Electronics,Smart Home,Paperplane,10996.51,432,Active
+265,Good Earthworks Haircare 0265,Beauty,Haircare,Pulse,1412.4,256,Active
+266,Good Earthworks Fitness 0266,Sports & Outdoors,Fitness,Cedar & Clay,6470.63,238,Active
+267,Good Earthworks Womenswear 0267,Fashion,Womenswear,Nova Home,4833.57,351,Active
+268,Northstar Audio 0268,Electronics,Audio,BluePeak,17987.34,190,Active
+269,BluePeak Smart Home 0269,Electronics,Smart Home,BluePeak,9901.82,241,Active
+270,Craftline Outdoor 0270,Sports & Outdoors,Outdoor,Everyday Co,10134.48,468,Active
+271,Craftline Learning 0271,Books,Learning,Good Earthworks,1391.66,126,Active
+272,Stride Outdoor 0272,Sports & Outdoors,Outdoor,BluePeak,1414.14,123,Active
+273,Urban Loom Small Appliances 0273,Home & Kitchen,Small Appliances,Nova Home,4930.88,368,Active
+274,Good Earthworks Storage 0274,Home & Kitchen,Storage,Paperplane,1087.64,380,Active
+275,Craftline Cookware 0275,Home & Kitchen,Cookware,Northstar,1136.74,16,Active
+276,BluePeak Skincare 0276,Beauty,Skincare,Mango Tree,3551.02,346,Active
+277,Everyday Co Menswear 0277,Fashion,Menswear,Northstar,6376.55,50,Active
+278,Mango Tree Small Appliances 0278,Home & Kitchen,Small Appliances,Everyday Co,14268.26,90,Active
+279,Craftline Womenswear 0279,Fashion,Womenswear,Pulse,6451.42,102,Active
+280,BluePeak Haircare 0280,Beauty,Haircare,Craftline,876.93,76,Active
+281,Northstar Yoga 0281,Sports & Outdoors,Yoga,Stride,199.38,411,Active
+282,Nova Home Mobile Accessories 0282,Electronics,Mobile Accessories,Urban Loom,1804.35,134,Active
+283,Stride Haircare 0283,Beauty,Haircare,Pulse,154.44,472,Active
+284,Cedar & Clay Yoga 0284,Sports & Outdoors,Yoga,Urban Loom,195.32,286,Active
+285,BluePeak Yoga 0285,Sports & Outdoors,Yoga,Mango Tree,2209.54,355,Active
+286,Everyday Co Womenswear 0286,Fashion,Womenswear,Good Earthworks,5922.51,62,Active
+287,Everyday Co Outdoor 0287,Sports & Outdoors,Outdoor,Nova Home,14509.86,298,Active
+288,Stride Audio 0288,Electronics,Audio,Northstar,4037.62,153,Active
+289,Mango Tree Mobile Accessories 0289,Electronics,Mobile Accessories,Pulse,169.8,337,Active
+290,Nova Home Fitness 0290,Sports & Outdoors,Fitness,Everyday Co,3259.03,141,Active
+291,Urban Loom Fitness 0291,Sports & Outdoors,Fitness,Urban Loom,9027.21,392,Active
+292,Stride Yoga 0292,Sports & Outdoors,Yoga,Paperplane,1061.31,316,Active
+293,Good Earthworks Menswear 0293,Fashion,Menswear,Nova Home,5435.9,399,Active
+294,Everyday Co Yoga 0294,Sports & Outdoors,Yoga,Paperplane,4404.66,92,Active
+295,Pulse Children 0295,Books,Children,Good Earthworks,1101.99,2,Active
+296,Mango Tree Yoga 0296,Sports & Outdoors,Yoga,Northstar,260.71,247,Active
+297,Stride Computers 0297,Electronics,Computers,Everyday Co,25388.5,451,Active
+298,Pulse Accessories 0298,Fashion,Accessories,Cedar & Clay,1567.64,5,Active
+299,Urban Loom Home Decor 0299,Home & Kitchen,Home Decor,Paperplane,5343.9,428,Active
+300,Good Earthworks Computers 0300,Electronics,Computers,Pulse,24059.55,207,Active
+301,Pulse Storage 0301,Home & Kitchen,Storage,Paperplane,758.08,243,Active
+302,Nova Home Smart Home 0302,Electronics,Smart Home,Good Earthworks,9193.36,110,Active
+303,Urban Loom Mobile Accessories 0303,Electronics,Mobile Accessories,Paperplane,672.64,383,Active
+304,Northstar Fitness 0304,Sports & Outdoors,Fitness,Good Earthworks,4871.54,153,Active
+305,Cedar & Clay Yoga 0305,Sports & Outdoors,Yoga,Mango Tree,1376.96,2,Active
+306,Cedar & Clay Personal Care 0306,Beauty,Personal Care,BluePeak,817.85,237,Active
+307,Craftline Learning 0307,Books,Learning,Craftline,854.46,109,Active
+308,Everyday Co Accessories 0308,Fashion,Accessories,Nova Home,4848.45,117,Active
+309,Mango Tree Small Appliances 0309,Home & Kitchen,Small Appliances,Nova Home,17564.82,390,Active
+310,Cedar & Clay Outdoor 0310,Sports & Outdoors,Outdoor,Northstar,17987.43,499,Active
+311,Craftline Accessories 0311,Fashion,Accessories,Northstar,4192.93,385,Active
+312,Stride Learning 0312,Books,Learning,Northstar,2024.84,201,Active
+313,Urban Loom Fitness 0313,Sports & Outdoors,Fitness,Urban Loom,5412.09,180,Active
+314,Mango Tree Small Appliances 0314,Home & Kitchen,Small Appliances,Everyday Co,14047.47,425,Active
+315,Pulse Children 0315,Books,Children,Urban Loom,166.29,499,Active
+316,Mango Tree Outdoor 0316,Sports & Outdoors,Outdoor,Craftline,17390.97,376,Active
+317,Pulse Home Decor 0317,Home & Kitchen,Home Decor,Northstar,2490.12,27,Active
+318,Cedar & Clay Learning 0318,Books,Learning,Pulse,664.0,82,Active
+319,Craftline Smart Home 0319,Electronics,Smart Home,Paperplane,8906.72,255,Active
+320,Craftline Haircare 0320,Beauty,Haircare,Cedar & Clay,1302.91,295,Active
+321,Everyday Co Womenswear 0321,Fashion,Womenswear,Craftline,7881.48,401,Active
+322,Northstar Haircare 0322,Beauty,Haircare,Paperplane,1866.36,26,Active
+323,Urban Loom Outdoor 0323,Sports & Outdoors,Outdoor,Mango Tree,13923.59,103,Active
+324,Urban Loom Smart Home 0324,Electronics,Smart Home,Urban Loom,7743.41,440,Active
+325,Craftline Home Decor 0325,Home & Kitchen,Home Decor,Pulse,2370.55,172,Active
+326,Good Earthworks Mobile Accessories 0326,Electronics,Mobile Accessories,Everyday Co,708.38,147,Active
+327,Craftline Fitness 0327,Sports & Outdoors,Fitness,Mango Tree,4580.07,278,Active
+328,Craftline Fiction 0328,Books,Fiction,Craftline,1028.02,454,Active
+329,BluePeak Fitness 0329,Sports & Outdoors,Fitness,Stride,11536.01,353,Active
+330,Urban Loom Womenswear 0330,Fashion,Womenswear,Urban Loom,6867.36,173,Active
+331,Cedar & Clay Smart Home 0331,Electronics,Smart Home,Paperplane,9250.28,170,Active
+332,Craftline Womenswear 0332,Fashion,Womenswear,Everyday Co,8224.4,34,Active
+333,Good Earthworks Personal Care 0333,Beauty,Personal Care,Everyday Co,2465.31,264,Active
+334,Stride Footwear 0334,Fashion,Footwear,Paperplane,9557.64,202,Active
+335,BluePeak Computers 0335,Electronics,Computers,Cedar & Clay,54306.03,114,Active
+336,Urban Loom Skincare 0336,Beauty,Skincare,BluePeak,355.77,441,Active
+337,Urban Loom Outdoor 0337,Sports & Outdoors,Outdoor,Paperplane,5259.45,94,Active
+338,Pulse Skincare 0338,Beauty,Skincare,Good Earthworks,2917.99,73,Active
+339,Nova Home Skincare 0339,Beauty,Skincare,Stride,556.58,290,Active
+340,Pulse Fiction 0340,Books,Fiction,Northstar,1090.67,88,Active
+341,BluePeak Menswear 0341,Fashion,Menswear,Urban Loom,1191.29,302,Active
+342,Cedar & Clay Small Appliances 0342,Home & Kitchen,Small Appliances,Nova Home,4824.61,331,Active
+343,Nova Home Footwear 0343,Fashion,Footwear,Northstar,7878.77,129,Active
+344,Northstar Skincare 0344,Beauty,Skincare,Pulse,442.48,442,Active
+345,Good Earthworks Fiction 0345,Books,Fiction,Nova Home,406.51,209,Active
+346,Paperplane Audio 0346,Electronics,Audio,Paperplane,7551.27,230,Active
+347,Cedar & Clay Small Appliances 0347,Home & Kitchen,Small Appliances,Mango Tree,1007.95,208,Active
+348,Nova Home Personal Care 0348,Beauty,Personal Care,BluePeak,550.2,246,Active
+349,BluePeak Learning 0349,Books,Learning,Northstar,454.1,27,Active
+350,Everyday Co Learning 0350,Books,Learning,Paperplane,401.91,211,Active
+351,Stride Small Appliances 0351,Home & Kitchen,Small Appliances,Mango Tree,8134.4,211,Active
+352,Northstar Computers 0352,Electronics,Computers,Paperplane,75330.67,111,Active
+353,Good Earthworks Accessories 0353,Fashion,Accessories,Good Earthworks,361.26,441,Active
+354,Mango Tree Audio 0354,Electronics,Audio,Pulse,9355.43,337,Active
+355,Paperplane Yoga 0355,Sports & Outdoors,Yoga,Cedar & Clay,4431.43,357,Active
+356,Nova Home Computers 0356,Electronics,Computers,Good Earthworks,40280.73,483,Active
+357,Craftline Children 0357,Books,Children,Good Earthworks,806.38,14,Active
+358,BluePeak Mobile Accessories 0358,Electronics,Mobile Accessories,Pulse,3047.62,235,Active
+359,Mango Tree Fiction 0359,Books,Fiction,Nova Home,139.45,101,Active
+360,Cedar & Clay Children 0360,Books,Children,Cedar & Clay,892.67,448,Active
+361,Paperplane Fiction 0361,Books,Fiction,Nova Home,862.83,218,Active
+362,Nova Home Fiction 0362,Books,Fiction,Mango Tree,422.81,141,Active
+363,Good Earthworks Fitness 0363,Sports & Outdoors,Fitness,Good Earthworks,8231.26,20,Active
+364,BluePeak Footwear 0364,Fashion,Footwear,Mango Tree,10567.08,44,Active
+365,Mango Tree Children 0365,Books,Children,Urban Loom,704.16,51,Active
+366,Pulse Yoga 0366,Sports & Outdoors,Yoga,Good Earthworks,2921.84,121,Active
+367,Craftline Fitness 0367,Sports & Outdoors,Fitness,Good Earthworks,4283.59,298,Active
+368,Mango Tree Footwear 0368,Fashion,Footwear,Mango Tree,5250.2,160,Active
+369,Paperplane Cookware 0369,Home & Kitchen,Cookware,Urban Loom,3423.95,440,Active
+370,Nova Home Haircare 0370,Beauty,Haircare,Craftline,1696.32,494,Active
+371,Nova Home Outdoor 0371,Sports & Outdoors,Outdoor,Stride,8045.81,237,Active
+372,Craftline Footwear 0372,Fashion,Footwear,Craftline,5247.24,104,Active
+373,Urban Loom Audio 0373,Electronics,Audio,Everyday Co,5743.12,97,Active
+374,Nova Home Computers 0374,Electronics,Computers,Pulse,66846.84,402,Active
+375,Paperplane Accessories 0375,Fashion,Accessories,Mango Tree,3744.23,326,Discontinued
+376,Stride Skincare 0376,Beauty,Skincare,BluePeak,325.88,87,Active
+377,BluePeak Storage 0377,Home & Kitchen,Storage,BluePeak,171.1,202,Active
+378,Everyday Co Outdoor 0378,Sports & Outdoors,Outdoor,Craftline,704.72,185,Active
+379,Northstar Audio 0379,Electronics,Audio,Cedar & Clay,7106.55,408,Active
+380,Good Earthworks Small Appliances 0380,Home & Kitchen,Small Appliances,Craftline,7080.51,486,Discontinued
+381,Cedar & Clay Haircare 0381,Beauty,Haircare,Nova Home,867.18,78,Active
+382,Urban Loom Cookware 0382,Home & Kitchen,Cookware,Mango Tree,2589.59,152,Active
+383,Cedar & Clay Yoga 0383,Sports & Outdoors,Yoga,Good Earthworks,4855.18,80,Active
+384,Nova Home Fiction 0384,Books,Fiction,Good Earthworks,856.21,377,Active
+385,Everyday Co Fitness 0385,Sports & Outdoors,Fitness,BluePeak,10874.11,116,Active
+386,Stride Children 0386,Books,Children,Cedar & Clay,236.93,233,Active
+387,Everyday Co Home Decor 0387,Home & Kitchen,Home Decor,Stride,662.73,70,Active
+388,Craftline Mobile Accessories 0388,Electronics,Mobile Accessories,Good Earthworks,2157.69,460,Active
+389,Cedar & Clay Menswear 0389,Fashion,Menswear,Urban Loom,1149.37,382,Active
+390,Nova Home Footwear 0390,Fashion,Footwear,Northstar,2866.48,122,Active
+391,Pulse Learning 0391,Books,Learning,Stride,758.64,78,Active
+392,Urban Loom Audio 0392,Electronics,Audio,Cedar & Clay,13245.3,82,Active
+393,BluePeak Womenswear 0393,Fashion,Womenswear,BluePeak,446.79,393,Active
+394,Pulse Children 0394,Books,Children,Craftline,137.49,207,Active
+395,Pulse Outdoor 0395,Sports & Outdoors,Outdoor,Nova Home,9724.89,11,Active
+396,BluePeak Womenswear 0396,Fashion,Womenswear,Mango Tree,5896.39,151,Active
+397,Northstar Haircare 0397,Beauty,Haircare,Cedar & Clay,955.12,251,Active
+398,Stride Haircare 0398,Beauty,Haircare,BluePeak,2699.95,28,Active
+399,Nova Home Audio 0399,Electronics,Audio,Good Earthworks,11369.66,296,Active
+400,Northstar Storage 0400,Home & Kitchen,Storage,Paperplane,2042.63,97,Active
+401,Nova Home Skincare 0401,Beauty,Skincare,Pulse,2275.51,271,Active
+402,Pulse Home Decor 0402,Home & Kitchen,Home Decor,Good Earthworks,1353.51,210,Active
+403,Northstar Storage 0403,Home & Kitchen,Storage,Urban Loom,1322.11,471,Active
+404,Cedar & Clay Footwear 0404,Fashion,Footwear,Urban Loom,10763.69,382,Active
+405,Paperplane Children 0405,Books,Children,Mango Tree,174.58,358,Active
+406,Northstar Accessories 0406,Fashion,Accessories,Northstar,1771.53,265,Active
+407,Urban Loom Storage 0407,Home & Kitchen,Storage,Stride,2545.14,194,Active
+408,Mango Tree Menswear 0408,Fashion,Menswear,Cedar & Clay,3725.92,262,Active
+409,Cedar & Clay Small Appliances 0409,Home & Kitchen,Small Appliances,Nova Home,13981.52,140,Active
+410,Paperplane Smart Home 0410,Electronics,Smart Home,Craftline,9650.18,33,Active
+411,Good Earthworks Skincare 0411,Beauty,Skincare,Mango Tree,3405.48,358,Active
+412,Good Earthworks Audio 0412,Electronics,Audio,Stride,17515.83,68,Active
+413,Mango Tree Audio 0413,Electronics,Audio,Northstar,11497.99,135,Active
+414,Mango Tree Skincare 0414,Beauty,Skincare,Everyday Co,360.27,18,Active
+415,Everyday Co Smart Home 0415,Electronics,Smart Home,Paperplane,4743.02,263,Active
+416,Urban Loom Smart Home 0416,Electronics,Smart Home,Craftline,7633.83,373,Active
+417,Paperplane Cookware 0417,Home & Kitchen,Cookware,BluePeak,5934.71,289,Active
+418,Urban Loom Yoga 0418,Sports & Outdoors,Yoga,Everyday Co,320.97,54,Active
+419,Paperplane Accessories 0419,Fashion,Accessories,Stride,2778.53,91,Active
+420,Pulse Fiction 0420,Books,Fiction,BluePeak,192.11,488,Active
+421,Northstar Mobile Accessories 0421,Electronics,Mobile Accessories,Mango Tree,2959.04,207,Active
+422,Paperplane Storage 0422,Home & Kitchen,Storage,Mango Tree,1972.44,323,Active
+423,Craftline Smart Home 0423,Electronics,Smart Home,Urban Loom,732.7,493,Active
+424,Good Earthworks Yoga 0424,Sports & Outdoors,Yoga,Good Earthworks,4842.83,95,Active
+425,Northstar Audio 0425,Electronics,Audio,Paperplane,8094.92,277,Active
+426,Cedar & Clay Small Appliances 0426,Home & Kitchen,Small Appliances,Urban Loom,4546.31,396,Active
+427,Paperplane Accessories 0427,Fashion,Accessories,Stride,4588.4,248,Active
+428,Urban Loom Smart Home 0428,Electronics,Smart Home,Nova Home,6128.18,436,Active
+429,Craftline Audio 0429,Electronics,Audio,Everyday Co,8349.34,368,Active
+430,Pulse Accessories 0430,Fashion,Accessories,Nova Home,3302.5,263,Active
+431,Pulse Outdoor 0431,Sports & Outdoors,Outdoor,Pulse,15270.31,204,Active
+432,Nova Home Storage 0432,Home & Kitchen,Storage,Craftline,2606.63,329,Active
+433,Cedar & Clay Mobile Accessories 0433,Electronics,Mobile Accessories,Good Earthworks,3429.1,264,Active
+434,Good Earthworks Fitness 0434,Sports & Outdoors,Fitness,Stride,839.06,185,Active
+435,Mango Tree Home Decor 0435,Home & Kitchen,Home Decor,Urban Loom,2050.19,413,Active
+436,Everyday Co Fiction 0436,Books,Fiction,Stride,396.9,50,Active
+437,Urban Loom Womenswear 0437,Fashion,Womenswear,BluePeak,7588.34,175,Active
+438,Nova Home Haircare 0438,Beauty,Haircare,Urban Loom,549.63,486,Active
+439,Good Earthworks Menswear 0439,Fashion,Menswear,Stride,3896.54,500,Active
+440,Northstar Haircare 0440,Beauty,Haircare,Everyday Co,1392.0,357,Active
+441,Mango Tree Haircare 0441,Beauty,Haircare,Everyday Co,347.49,224,Active
+442,Good Earthworks Yoga 0442,Sports & Outdoors,Yoga,Craftline,3765.11,399,Active
+443,Mango Tree Computers 0443,Electronics,Computers,Pulse,78416.92,42,Active
+444,Northstar Accessories 0444,Fashion,Accessories,BluePeak,4154.26,126,Active
+445,Pulse Learning 0445,Books,Learning,Craftline,1866.29,353,Active
+446,Good Earthworks Home Decor 0446,Home & Kitchen,Home Decor,Urban Loom,4388.83,66,Active
+447,Mango Tree Children 0447,Books,Children,Stride,1119.91,298,Discontinued
+448,Pulse Computers 0448,Electronics,Computers,Urban Loom,38467.71,50,Active
+449,BluePeak Children 0449,Books,Children,Northstar,868.99,405,Active
+450,Pulse Haircare 0450,Beauty,Haircare,Mango Tree,2962.77,56,Active
+451,Stride Smart Home 0451,Electronics,Smart Home,Paperplane,2743.19,123,Active
+452,Northstar Computers 0452,Electronics,Computers,Good Earthworks,16951.26,437,Active
+453,Nova Home Personal Care 0453,Beauty,Personal Care,Mango Tree,2222.32,206,Active
+454,Urban Loom Learning 0454,Books,Learning,Paperplane,1007.82,399,Active
+455,Cedar & Clay Personal Care 0455,Beauty,Personal Care,Stride,2164.99,26,Active
+456,Pulse Audio 0456,Electronics,Audio,Urban Loom,1880.2,334,Active
+457,Northstar Computers 0457,Electronics,Computers,BluePeak,66446.47,460,Active
+458,BluePeak Personal Care 0458,Beauty,Personal Care,Pulse,471.52,191,Active
+459,Stride Haircare 0459,Beauty,Haircare,Good Earthworks,2578.62,466,Active
+460,Stride Yoga 0460,Sports & Outdoors,Yoga,Stride,4851.56,61,Active
+461,Cedar & Clay Smart Home 0461,Electronics,Smart Home,Stride,1886.15,141,Active
+462,Stride Fiction 0462,Books,Fiction,Everyday Co,1037.62,343,Active
+463,Cedar & Clay Cookware 0463,Home & Kitchen,Cookware,Pulse,4610.91,367,Active
+464,BluePeak Yoga 0464,Sports & Outdoors,Yoga,Good Earthworks,3559.11,266,Active
+465,Mango Tree Personal Care 0465,Beauty,Personal Care,Paperplane,232.05,227,Active
+466,BluePeak Learning 0466,Books,Learning,Cedar & Clay,531.29,193,Active
+467,Northstar Storage 0467,Home & Kitchen,Storage,Everyday Co,2814.9,103,Active
+468,Paperplane Audio 0468,Electronics,Audio,Paperplane,2944.32,86,Active
+469,Craftline Cookware 0469,Home & Kitchen,Cookware,Pulse,7404.51,183,Active
+470,Nova Home Personal Care 0470,Beauty,Personal Care,Paperplane,727.72,221,Active
+471,Pulse Learning 0471,Books,Learning,Urban Loom,452.3,356,Active
+472,Urban Loom Small Appliances 0472,Home & Kitchen,Small Appliances,Craftline,17547.65,65,Active
+473,Cedar & Clay Fiction 0473,Books,Fiction,Nova Home,209.89,455,Active
+474,Good Earthworks Accessories 0474,Fashion,Accessories,Paperplane,995.63,215,Active
+475,Stride Haircare 0475,Beauty,Haircare,Cedar & Clay,2771.73,190,Active
+476,Pulse Storage 0476,Home & Kitchen,Storage,Pulse,2219.48,297,Active
+477,Good Earthworks Personal Care 0477,Beauty,Personal Care,Urban Loom,1927.22,72,Active
+478,Paperplane Accessories 0478,Fashion,Accessories,Good Earthworks,2973.08,499,Active
+479,Mango Tree Personal Care 0479,Beauty,Personal Care,Nova Home,2301.05,145,Active
+480,Craftline Menswear 0480,Fashion,Menswear,Everyday Co,2023.81,85,Active
+481,Stride Outdoor 0481,Sports & Outdoors,Outdoor,Mango Tree,15200.46,453,Active
+482,BluePeak Computers 0482,Electronics,Computers,BluePeak,67480.18,108,Active
+483,Urban Loom Yoga 0483,Sports & Outdoors,Yoga,Nova Home,1101.35,315,Active
+484,Stride Haircare 0484,Beauty,Haircare,Urban Loom,1077.91,19,Active
+485,Mango Tree Womenswear 0485,Fashion,Womenswear,Good Earthworks,7402.79,100,Active
+486,Paperplane Yoga 0486,Sports & Outdoors,Yoga,Cedar & Clay,3862.79,164,Active
+487,BluePeak Skincare 0487,Beauty,Skincare,Good Earthworks,4027.88,41,Active
+488,Good Earthworks Skincare 0488,Beauty,Skincare,Northstar,1630.52,412,Discontinued
+489,Pulse Smart Home 0489,Electronics,Smart Home,Mango Tree,4840.96,331,Active
+490,Cedar & Clay Outdoor 0490,Sports & Outdoors,Outdoor,Everyday Co,1749.72,145,Active
+491,Pulse Home Decor 0491,Home & Kitchen,Home Decor,Craftline,3618.08,98,Discontinued
+492,Urban Loom Personal Care 0492,Beauty,Personal Care,Cedar & Clay,2152.36,173,Active
+493,BluePeak Children 0493,Books,Children,Northstar,818.67,79,Active
+494,Cedar & Clay Personal Care 0494,Beauty,Personal Care,Nova Home,131.76,70,Active
+495,Pulse Fiction 0495,Books,Fiction,Everyday Co,986.03,105,Active
+496,Good Earthworks Learning 0496,Books,Learning,Stride,807.97,75,Active
+497,Urban Loom Menswear 0497,Fashion,Menswear,Mango Tree,831.09,324,Active
+498,Stride Home Decor 0498,Home & Kitchen,Home Decor,BluePeak,5443.51,116,Active
+499,Paperplane Home Decor 0499,Home & Kitchen,Home Decor,BluePeak,635.57,325,Active
+500,Nova Home Womenswear 0500,Fashion,Womenswear,Mango Tree,1246.17,382,Active
+501,Everyday Co Audio 0501,Electronics,Audio,Paperplane,14401.56,207,Active
+502,Everyday Co Footwear 0502,Fashion,Footwear,BluePeak,3116.09,242,Active
+503,Paperplane Accessories 0503,Fashion,Accessories,BluePeak,3014.12,464,Active
+504,Craftline Audio 0504,Electronics,Audio,BluePeak,3010.29,375,Active
+505,Urban Loom Fitness 0505,Sports & Outdoors,Fitness,Paperplane,2839.11,108,Active
+506,Mango Tree Outdoor 0506,Sports & Outdoors,Outdoor,Urban Loom,6037.26,9,Active
+507,Paperplane Personal Care 0507,Beauty,Personal Care,BluePeak,1693.61,254,Active
+508,Pulse Children 0508,Books,Children,Good Earthworks,298.96,359,Active
+509,Urban Loom Yoga 0509,Sports & Outdoors,Yoga,Nova Home,3191.48,306,Active
+510,BluePeak Outdoor 0510,Sports & Outdoors,Outdoor,Nova Home,10776.69,182,Active
+511,Stride Haircare 0511,Beauty,Haircare,Craftline,2866.36,340,Active
+512,Northstar Yoga 0512,Sports & Outdoors,Yoga,Good Earthworks,2846.26,237,Active
+513,Craftline Audio 0513,Electronics,Audio,Pulse,9833.71,439,Active
+514,Nova Home Learning 0514,Books,Learning,Paperplane,1394.01,166,Active
+515,Paperplane Accessories 0515,Fashion,Accessories,Nova Home,1278.68,465,Active
+516,Good Earthworks Yoga 0516,Sports & Outdoors,Yoga,Nova Home,4411.87,345,Active
+517,Stride Personal Care 0517,Beauty,Personal Care,Northstar,2395.84,231,Active
+518,Northstar Yoga 0518,Sports & Outdoors,Yoga,Stride,1141.74,447,Active
+519,BluePeak Outdoor 0519,Sports & Outdoors,Outdoor,Good Earthworks,878.78,419,Active
+520,Northstar Computers 0520,Electronics,Computers,Craftline,36840.75,132,Active
+521,Nova Home Menswear 0521,Fashion,Menswear,Mango Tree,509.44,65,Active
+522,Stride Womenswear 0522,Fashion,Womenswear,Everyday Co,7564.55,392,Active
+523,Northstar Womenswear 0523,Fashion,Womenswear,Everyday Co,8601.17,109,Active
+524,Nova Home Footwear 0524,Fashion,Footwear,Northstar,7031.96,183,Active
+525,Cedar & Clay Fiction 0525,Books,Fiction,Mango Tree,555.36,360,Active
+526,Craftline Accessories 0526,Fashion,Accessories,Craftline,1311.6,218,Active
+527,Nova Home Outdoor 0527,Sports & Outdoors,Outdoor,Cedar & Clay,8032.94,62,Active
+528,Stride Home Decor 0528,Home & Kitchen,Home Decor,Cedar & Clay,2088.47,275,Active
+529,Northstar Learning 0529,Books,Learning,Northstar,380.75,177,Active
+530,Stride Learning 0530,Books,Learning,Mango Tree,1630.1,379,Active
+531,Northstar Storage 0531,Home & Kitchen,Storage,Urban Loom,1262.01,455,Active
+532,Nova Home Fitness 0532,Sports & Outdoors,Fitness,Everyday Co,6426.54,124,Active
+533,Stride Small Appliances 0533,Home & Kitchen,Small Appliances,Everyday Co,13868.76,418,Discontinued
+534,Craftline Computers 0534,Electronics,Computers,Nova Home,78793.28,191,Active
+535,Pulse Learning 0535,Books,Learning,Cedar & Clay,896.05,283,Discontinued
+536,Everyday Co Haircare 0536,Beauty,Haircare,Stride,2439.41,493,Active
+537,Mango Tree Computers 0537,Electronics,Computers,Mango Tree,13316.44,381,Active
+538,BluePeak Outdoor 0538,Sports & Outdoors,Outdoor,Paperplane,4628.44,225,Active
+539,Cedar & Clay Footwear 0539,Fashion,Footwear,Cedar & Clay,2621.84,39,Active
+540,Nova Home Children 0540,Books,Children,Urban Loom,560.96,171,Active
+541,Craftline Learning 0541,Books,Learning,Mango Tree,1605.17,443,Active
+542,Nova Home Personal Care 0542,Beauty,Personal Care,Mango Tree,1844.39,297,Active
+543,Cedar & Clay Personal Care 0543,Beauty,Personal Care,Everyday Co,341.12,186,Active
+544,Cedar & Clay Fiction 0544,Books,Fiction,Cedar & Clay,1069.12,441,Active
+545,Mango Tree Smart Home 0545,Electronics,Smart Home,Northstar,7795.14,380,Active
+546,Paperplane Children 0546,Books,Children,Urban Loom,1148.81,231,Active
+547,Cedar & Clay Fitness 0547,Sports & Outdoors,Fitness,Northstar,5558.15,18,Active
+548,Northstar Haircare 0548,Beauty,Haircare,Mango Tree,743.65,162,Active
+549,Good Earthworks Fitness 0549,Sports & Outdoors,Fitness,Craftline,399.04,218,Active
+550,Northstar Yoga 0550,Sports & Outdoors,Yoga,Paperplane,4068.92,5,Active
+551,Northstar Cookware 0551,Home & Kitchen,Cookware,Good Earthworks,717.37,125,Active
+552,Everyday Co Yoga 0552,Sports & Outdoors,Yoga,Everyday Co,4427.71,243,Active
+553,Good Earthworks Footwear 0553,Fashion,Footwear,Urban Loom,8693.51,474,Active
+554,Mango Tree Haircare 0554,Beauty,Haircare,Mango Tree,2542.63,117,Active
+555,Nova Home Footwear 0555,Fashion,Footwear,Everyday Co,1831.93,315,Active
+556,Mango Tree Personal Care 0556,Beauty,Personal Care,Urban Loom,195.86,65,Active
+557,Good Earthworks Learning 0557,Books,Learning,Good Earthworks,1393.44,34,Active
+558,Good Earthworks Yoga 0558,Sports & Outdoors,Yoga,Nova Home,2716.96,259,Active
+559,Urban Loom Yoga 0559,Sports & Outdoors,Yoga,Paperplane,2918.04,331,Active
+560,BluePeak Footwear 0560,Fashion,Footwear,Northstar,3545.15,86,Active
+561,Northstar Home Decor 0561,Home & Kitchen,Home Decor,Urban Loom,1229.85,60,Active
+562,Mango Tree Menswear 0562,Fashion,Menswear,Paperplane,2674.69,270,Active
+563,BluePeak Fitness 0563,Sports & Outdoors,Fitness,Nova Home,11623.25,74,Active
+564,BluePeak Learning 0564,Books,Learning,Everyday Co,2351.64,442,Active
+565,Cedar & Clay Audio 0565,Electronics,Audio,Nova Home,2650.08,213,Active
+566,Everyday Co Footwear 0566,Fashion,Footwear,Urban Loom,5692.52,5,Active
+567,Stride Fiction 0567,Books,Fiction,Good Earthworks,910.53,366,Active
+568,Good Earthworks Fiction 0568,Books,Fiction,Stride,1095.54,441,Active
+569,Urban Loom Home Decor 0569,Home & Kitchen,Home Decor,Urban Loom,5759.83,406,Active
+570,Stride Fitness 0570,Sports & Outdoors,Fitness,BluePeak,6436.48,352,Active
+571,BluePeak Haircare 0571,Beauty,Haircare,BluePeak,2410.0,388,Active
+572,Paperplane Haircare 0572,Beauty,Haircare,Everyday Co,2175.99,2,Active
+573,Northstar Smart Home 0573,Electronics,Smart Home,Cedar & Clay,7531.49,76,Active
+574,Paperplane Fiction 0574,Books,Fiction,BluePeak,604.72,231,Active
+575,Good Earthworks Skincare 0575,Beauty,Skincare,BluePeak,2950.45,309,Active
+576,Good Earthworks Learning 0576,Books,Learning,Northstar,1245.05,415,Active
+577,Nova Home Skincare 0577,Beauty,Skincare,Good Earthworks,3075.93,12,Active
+578,Urban Loom Fiction 0578,Books,Fiction,Paperplane,655.9,337,Active
+579,Nova Home Learning 0579,Books,Learning,Mango Tree,1559.22,98,Active
+580,Stride Accessories 0580,Fashion,Accessories,Craftline,324.7,407,Active
+581,Everyday Co Fiction 0581,Books,Fiction,Cedar & Clay,838.82,322,Active
+582,Cedar & Clay Yoga 0582,Sports & Outdoors,Yoga,BluePeak,3458.04,54,Active
+583,BluePeak Cookware 0583,Home & Kitchen,Cookware,BluePeak,5122.5,164,Active
+584,Mango Tree Mobile Accessories 0584,Electronics,Mobile Accessories,Urban Loom,3974.64,422,Active
+585,BluePeak Learning 0585,Books,Learning,Everyday Co,1710.85,309,Active
+586,Urban Loom Cookware 0586,Home & Kitchen,Cookware,Stride,1203.8,77,Active
+587,Pulse Yoga 0587,Sports & Outdoors,Yoga,Pulse,534.05,321,Active
+588,Good Earthworks Footwear 0588,Fashion,Footwear,Urban Loom,10963.46,291,Active
+589,Stride Footwear 0589,Fashion,Footwear,Cedar & Clay,6148.3,301,Active
+590,Good Earthworks Storage 0590,Home & Kitchen,Storage,Nova Home,2577.72,48,Active
+591,Paperplane Footwear 0591,Fashion,Footwear,Stride,8856.93,255,Active
+592,Urban Loom Outdoor 0592,Sports & Outdoors,Outdoor,Craftline,3432.81,132,Active
+593,Nova Home Mobile Accessories 0593,Electronics,Mobile Accessories,BluePeak,4017.94,158,Active
+594,Stride Storage 0594,Home & Kitchen,Storage,Good Earthworks,1631.95,307,Active
+595,Mango Tree Computers 0595,Electronics,Computers,Paperplane,23127.38,2,Active
+596,Paperplane Haircare 0596,Beauty,Haircare,Paperplane,1204.5,105,Discontinued
+597,Northstar Fitness 0597,Sports & Outdoors,Fitness,Nova Home,2483.39,159,Active
+598,Northstar Learning 0598,Books,Learning,Cedar & Clay,2269.39,430,Active
+599,Craftline Children 0599,Books,Children,Pulse,163.84,481,Discontinued
+600,Northstar Small Appliances 0600,Home & Kitchen,Small Appliances,Mango Tree,14604.44,59,Active
+601,BluePeak Skincare 0601,Beauty,Skincare,Cedar & Clay,2422.41,281,Active
+602,Northstar Outdoor 0602,Sports & Outdoors,Outdoor,Northstar,17684.5,37,Active
+603,Cedar & Clay Womenswear 0603,Fashion,Womenswear,Paperplane,7998.2,302,Active
+604,Pulse Cookware 0604,Home & Kitchen,Cookware,Northstar,4580.54,101,Active
+605,Northstar Skincare 0605,Beauty,Skincare,Cedar & Clay,3180.54,497,Active
+606,Good Earthworks Skincare 0606,Beauty,Skincare,Northstar,566.6,236,Discontinued
+607,Urban Loom Accessories 0607,Fashion,Accessories,Nova Home,1377.48,84,Active
+608,Everyday Co Outdoor 0608,Sports & Outdoors,Outdoor,Paperplane,6417.27,354,Active
+609,Northstar Fiction 0609,Books,Fiction,Good Earthworks,167.05,33,Active
+610,Nova Home Mobile Accessories 0610,Electronics,Mobile Accessories,Everyday Co,3242.8,369,Active
+611,Pulse Yoga 0611,Sports & Outdoors,Yoga,Good Earthworks,2803.27,255,Active
+612,Paperplane Home Decor 0612,Home & Kitchen,Home Decor,Paperplane,1812.23,388,Active
+613,Everyday Co Outdoor 0613,Sports & Outdoors,Outdoor,Urban Loom,5076.81,127,Active
+614,Good Earthworks Fitness 0614,Sports & Outdoors,Fitness,BluePeak,7951.11,371,Active
+615,Northstar Smart Home 0615,Electronics,Smart Home,Good Earthworks,8415.56,5,Active
+616,Good Earthworks Yoga 0616,Sports & Outdoors,Yoga,BluePeak,1603.94,75,Active
+617,Good Earthworks Haircare 0617,Beauty,Haircare,Pulse,398.26,429,Active
+618,Craftline Fiction 0618,Books,Fiction,Northstar,354.41,320,Active
+619,Northstar Smart Home 0619,Electronics,Smart Home,Pulse,9370.51,168,Active
+620,Urban Loom Fiction 0620,Books,Fiction,Pulse,1130.7,500,Active
+621,Craftline Small Appliances 0621,Home & Kitchen,Small Appliances,Good Earthworks,1421.85,431,Active
+622,Nova Home Skincare 0622,Beauty,Skincare,Urban Loom,1535.73,465,Active
+623,Craftline Haircare 0623,Beauty,Haircare,Stride,1318.77,7,Discontinued
+624,Nova Home Cookware 0624,Home & Kitchen,Cookware,Paperplane,1653.76,263,Active
+625,Cedar & Clay Skincare 0625,Beauty,Skincare,Everyday Co,3165.95,471,Active
+626,Mango Tree Small Appliances 0626,Home & Kitchen,Small Appliances,Paperplane,16354.44,123,Active
+627,Pulse Personal Care 0627,Beauty,Personal Care,Northstar,1764.38,291,Active
+628,Pulse Computers 0628,Electronics,Computers,Pulse,1960.88,101,Active
+629,Mango Tree Home Decor 0629,Home & Kitchen,Home Decor,Pulse,645.09,113,Active
+630,Mango Tree Smart Home 0630,Electronics,Smart Home,Good Earthworks,2584.44,377,Active
+631,Paperplane Small Appliances 0631,Home & Kitchen,Small Appliances,Nova Home,6289.77,291,Active
+632,Paperplane Fitness 0632,Sports & Outdoors,Fitness,Good Earthworks,6895.66,283,Active
+633,Mango Tree Footwear 0633,Fashion,Footwear,BluePeak,718.22,120,Active
+634,Everyday Co Learning 0634,Books,Learning,Everyday Co,2196.08,328,Active
+635,Northstar Womenswear 0635,Fashion,Womenswear,Paperplane,2999.75,19,Active
+636,Urban Loom Learning 0636,Books,Learning,Good Earthworks,1318.49,270,Active
+637,Craftline Mobile Accessories 0637,Electronics,Mobile Accessories,Nova Home,554.08,154,Active
+638,Stride Storage 0638,Home & Kitchen,Storage,Northstar,1468.18,331,Active
+639,Cedar & Clay Haircare 0639,Beauty,Haircare,Paperplane,2870.82,419,Active
+640,Pulse Yoga 0640,Sports & Outdoors,Yoga,Northstar,1273.13,344,Active
+641,Stride Audio 0641,Electronics,Audio,Urban Loom,7079.9,195,Active
+642,BluePeak Haircare 0642,Beauty,Haircare,Northstar,1975.31,127,Active
+643,Stride Mobile Accessories 0643,Electronics,Mobile Accessories,Nova Home,4077.11,73,Active
+644,Northstar Skincare 0644,Beauty,Skincare,Paperplane,2754.65,156,Active
+645,Paperplane Skincare 0645,Beauty,Skincare,Good Earthworks,3955.34,496,Active
+646,Craftline Personal Care 0646,Beauty,Personal Care,Craftline,1045.18,332,Active
+647,BluePeak Fiction 0647,Books,Fiction,BluePeak,273.71,23,Active
+648,Urban Loom Skincare 0648,Beauty,Skincare,Pulse,3915.72,363,Active
+649,Paperplane Audio 0649,Electronics,Audio,Good Earthworks,9714.66,153,Active
+650,Northstar Fitness 0650,Sports & Outdoors,Fitness,Urban Loom,5803.21,350,Active
+651,Urban Loom Outdoor 0651,Sports & Outdoors,Outdoor,Paperplane,664.81,254,Active
+652,Pulse Menswear 0652,Fashion,Menswear,Urban Loom,4275.38,243,Active
+653,Northstar Menswear 0653,Fashion,Menswear,Northstar,2881.95,219,Active
+654,Nova Home Skincare 0654,Beauty,Skincare,BluePeak,4347.39,60,Discontinued
+655,Nova Home Children 0655,Books,Children,Urban Loom,727.29,339,Active
+656,Mango Tree Yoga 0656,Sports & Outdoors,Yoga,Cedar & Clay,240.37,269,Active
+657,BluePeak Accessories 0657,Fashion,Accessories,Craftline,2467.01,460,Active
+658,Paperplane Mobile Accessories 0658,Electronics,Mobile Accessories,Mango Tree,1542.56,266,Active
+659,BluePeak Outdoor 0659,Sports & Outdoors,Outdoor,Cedar & Clay,11933.08,289,Active
+660,Stride Womenswear 0660,Fashion,Womenswear,Nova Home,3867.48,466,Active
+661,Northstar Outdoor 0661,Sports & Outdoors,Outdoor,Urban Loom,4894.28,249,Active
+662,Good Earthworks Menswear 0662,Fashion,Menswear,BluePeak,6167.08,174,Active
+663,Northstar Haircare 0663,Beauty,Haircare,Pulse,2887.41,365,Active
+664,Nova Home Personal Care 0664,Beauty,Personal Care,Nova Home,2121.33,82,Active
+665,Cedar & Clay Computers 0665,Electronics,Computers,Urban Loom,17292.34,134,Active
+666,Good Earthworks Computers 0666,Electronics,Computers,Cedar & Clay,12321.33,386,Active
+667,Pulse Computers 0667,Electronics,Computers,Good Earthworks,7483.45,251,Active
+668,Mango Tree Personal Care 0668,Beauty,Personal Care,Craftline,1289.66,396,Active
+669,Nova Home Computers 0669,Electronics,Computers,Northstar,60625.74,21,Active
+670,Good Earthworks Fitness 0670,Sports & Outdoors,Fitness,Craftline,1940.62,61,Active
+671,Nova Home Learning 0671,Books,Learning,Urban Loom,324.28,455,Active
+672,Paperplane Children 0672,Books,Children,Urban Loom,927.27,201,Active
+673,Cedar & Clay Home Decor 0673,Home & Kitchen,Home Decor,Mango Tree,4637.88,187,Active
+674,Urban Loom Mobile Accessories 0674,Electronics,Mobile Accessories,Stride,2569.99,431,Active
+675,Everyday Co Smart Home 0675,Electronics,Smart Home,Mango Tree,3190.21,214,Active
+676,Northstar Haircare 0676,Beauty,Haircare,Nova Home,180.65,412,Active
+677,Nova Home Fitness 0677,Sports & Outdoors,Fitness,Urban Loom,1866.2,161,Active
+678,Good Earthworks Accessories 0678,Fashion,Accessories,Cedar & Clay,4441.25,422,Active
+679,Pulse Computers 0679,Electronics,Computers,Stride,80935.99,61,Active
+680,Nova Home Haircare 0680,Beauty,Haircare,Mango Tree,1459.57,445,Active
+681,Cedar & Clay Cookware 0681,Home & Kitchen,Cookware,Craftline,1253.38,151,Active
+682,Urban Loom Computers 0682,Electronics,Computers,Urban Loom,4670.04,484,Active
+683,Urban Loom Cookware 0683,Home & Kitchen,Cookware,BluePeak,1017.33,268,Active
+684,Northstar Fiction 0684,Books,Fiction,Paperplane,841.0,32,Active
+685,Pulse Outdoor 0685,Sports & Outdoors,Outdoor,Cedar & Clay,17953.98,425,Active
+686,Pulse Children 0686,Books,Children,Cedar & Clay,1473.22,233,Active
+687,Good Earthworks Fitness 0687,Sports & Outdoors,Fitness,Good Earthworks,3894.83,450,Active
+688,Paperplane Learning 0688,Books,Learning,Northstar,1111.47,36,Active
+689,Pulse Skincare 0689,Beauty,Skincare,Northstar,4406.39,215,Active
+690,Nova Home Smart Home 0690,Electronics,Smart Home,Northstar,554.9,316,Active
+691,Urban Loom Smart Home 0691,Electronics,Smart Home,Craftline,6172.82,428,Active
+692,Paperplane Footwear 0692,Fashion,Footwear,BluePeak,2406.73,423,Active
+693,Pulse Haircare 0693,Beauty,Haircare,Stride,334.06,358,Active
+694,Northstar Fiction 0694,Books,Fiction,Northstar,1160.19,166,Active
+695,Good Earthworks Learning 0695,Books,Learning,Urban Loom,1692.73,77,Active
+696,Pulse Cookware 0696,Home & Kitchen,Cookware,Paperplane,7473.28,81,Active
+697,Cedar & Clay Audio 0697,Electronics,Audio,Pulse,15679.46,89,Active
+698,Craftline Children 0698,Books,Children,Cedar & Clay,1287.83,230,Active
+699,Mango Tree Learning 0699,Books,Learning,Stride,607.91,237,Active
+700,Good Earthworks Computers 0700,Electronics,Computers,Craftline,73848.54,117,Active
+701,Nova Home Outdoor 0701,Sports & Outdoors,Outdoor,BluePeak,16247.36,121,Active
+702,BluePeak Yoga 0702,Sports & Outdoors,Yoga,Cedar & Clay,2090.34,163,Active
+703,Paperplane Footwear 0703,Fashion,Footwear,Nova Home,1422.8,306,Active
+704,BluePeak Skincare 0704,Beauty,Skincare,Everyday Co,3988.9,292,Discontinued
+705,Nova Home Learning 0705,Books,Learning,Cedar & Clay,1861.18,117,Active
+706,Paperplane Skincare 0706,Beauty,Skincare,Cedar & Clay,1119.54,320,Active
+707,Mango Tree Footwear 0707,Fashion,Footwear,Urban Loom,9905.76,422,Active
+708,Mango Tree Footwear 0708,Fashion,Footwear,Craftline,7002.61,121,Active
+709,Paperplane Cookware 0709,Home & Kitchen,Cookware,Everyday Co,4826.19,158,Active
+710,Everyday Co Outdoor 0710,Sports & Outdoors,Outdoor,BluePeak,1419.23,117,Active
+711,Pulse Storage 0711,Home & Kitchen,Storage,Northstar,1697.25,365,Active
+712,Good Earthworks Haircare 0712,Beauty,Haircare,Good Earthworks,166.48,58,Active
+713,Good Earthworks Haircare 0713,Beauty,Haircare,BluePeak,1272.03,105,Active
+714,Everyday Co Computers 0714,Electronics,Computers,Craftline,24723.7,234,Active
+715,Northstar Yoga 0715,Sports & Outdoors,Yoga,Northstar,2114.01,496,Active
+716,BluePeak Outdoor 0716,Sports & Outdoors,Outdoor,Urban Loom,6404.05,162,Active
+717,Pulse Outdoor 0717,Sports & Outdoors,Outdoor,Nova Home,6793.43,305,Active
+718,Good Earthworks Computers 0718,Electronics,Computers,Stride,75160.47,180,Active
+719,Nova Home Storage 0719,Home & Kitchen,Storage,Paperplane,304.08,40,Active
+720,Paperplane Home Decor 0720,Home & Kitchen,Home Decor,Craftline,1107.85,234,Active
+721,Paperplane Home Decor 0721,Home & Kitchen,Home Decor,Craftline,1419.59,193,Active
+722,Nova Home Mobile Accessories 0722,Electronics,Mobile Accessories,Nova Home,2759.02,288,Active
+723,Good Earthworks Menswear 0723,Fashion,Menswear,Urban Loom,2686.24,129,Discontinued
+724,Cedar & Clay Smart Home 0724,Electronics,Smart Home,Pulse,10182.71,14,Active
+725,Nova Home Fitness 0725,Sports & Outdoors,Fitness,Everyday Co,3290.37,130,Active
+726,Pulse Smart Home 0726,Electronics,Smart Home,Northstar,7735.38,67,Active
+727,Pulse Haircare 0727,Beauty,Haircare,Northstar,1913.98,177,Active
+728,Pulse Footwear 0728,Fashion,Footwear,Northstar,449.44,375,Active
+729,Mango Tree Outdoor 0729,Sports & Outdoors,Outdoor,Stride,17080.51,192,Active
+730,Craftline Outdoor 0730,Sports & Outdoors,Outdoor,Paperplane,8235.63,374,Active
+731,Craftline Fitness 0731,Sports & Outdoors,Fitness,Urban Loom,10229.7,361,Active
+732,Cedar & Clay Personal Care 0732,Beauty,Personal Care,Urban Loom,1308.27,97,Active
+733,Pulse Outdoor 0733,Sports & Outdoors,Outdoor,Stride,17774.58,208,Active
+734,Craftline Fitness 0734,Sports & Outdoors,Fitness,Everyday Co,10366.94,132,Active
+735,Good Earthworks Fitness 0735,Sports & Outdoors,Fitness,Paperplane,9056.27,268,Active
+736,BluePeak Yoga 0736,Sports & Outdoors,Yoga,Mango Tree,1642.23,152,Active
+737,Cedar & Clay Learning 0737,Books,Learning,Everyday Co,701.23,126,Active
+738,Urban Loom Mobile Accessories 0738,Electronics,Mobile Accessories,Pulse,3402.18,499,Active
+739,Good Earthworks Cookware 0739,Home & Kitchen,Cookware,Paperplane,4755.37,348,Active
+740,Good Earthworks Personal Care 0740,Beauty,Personal Care,Pulse,787.42,455,Active
+741,Paperplane Fiction 0741,Books,Fiction,Paperplane,664.94,425,Discontinued
+742,Craftline Fitness 0742,Sports & Outdoors,Fitness,Stride,5654.71,500,Active
+743,Mango Tree Accessories 0743,Fashion,Accessories,Mango Tree,723.9,162,Active
+744,Mango Tree Menswear 0744,Fashion,Menswear,BluePeak,6341.14,414,Discontinued
+745,Good Earthworks Fiction 0745,Books,Fiction,Paperplane,203.62,349,Active
+746,Cedar & Clay Learning 0746,Books,Learning,Northstar,1669.6,374,Active
+747,Mango Tree Outdoor 0747,Sports & Outdoors,Outdoor,Nova Home,14542.26,294,Active
+748,Good Earthworks Menswear 0748,Fashion,Menswear,Urban Loom,1238.65,470,Active
+749,BluePeak Skincare 0749,Beauty,Skincare,Urban Loom,1687.06,430,Active
+750,Nova Home Footwear 0750,Fashion,Footwear,Stride,3393.37,50,Active
+751,Mango Tree Outdoor 0751,Sports & Outdoors,Outdoor,Mango Tree,377.18,394,Active
+752,Northstar Children 0752,Books,Children,Everyday Co,998.6,400,Discontinued
+753,Mango Tree Womenswear 0753,Fashion,Womenswear,Cedar & Clay,8485.63,76,Active
+754,Good Earthworks Fiction 0754,Books,Fiction,Cedar & Clay,160.38,253,Active
+755,Northstar Outdoor 0755,Sports & Outdoors,Outdoor,Everyday Co,5235.19,244,Discontinued
+756,Craftline Menswear 0756,Fashion,Menswear,Stride,1378.62,67,Active
+757,Pulse Haircare 0757,Beauty,Haircare,Nova Home,1021.53,36,Active
+758,Cedar & Clay Cookware 0758,Home & Kitchen,Cookware,Cedar & Clay,3684.4,401,Active
+759,Mango Tree Cookware 0759,Home & Kitchen,Cookware,Good Earthworks,6819.57,468,Active
+760,BluePeak Storage 0760,Home & Kitchen,Storage,Craftline,1855.6,439,Active
+761,Pulse Footwear 0761,Fashion,Footwear,Pulse,9882.92,286,Active
+762,Urban Loom Menswear 0762,Fashion,Menswear,BluePeak,4845.67,445,Active
+763,Paperplane Fitness 0763,Sports & Outdoors,Fitness,Urban Loom,9335.33,99,Active
+764,BluePeak Fitness 0764,Sports & Outdoors,Fitness,Mango Tree,1001.42,38,Active
+765,Northstar Small Appliances 0765,Home & Kitchen,Small Appliances,Nova Home,8477.69,463,Active
+766,Cedar & Clay Audio 0766,Electronics,Audio,BluePeak,11115.38,75,Active
+767,Craftline Storage 0767,Home & Kitchen,Storage,Mango Tree,2097.67,359,Active
+768,Nova Home Learning 0768,Books,Learning,Paperplane,2366.25,335,Active
+769,Mango Tree Menswear 0769,Fashion,Menswear,Mango Tree,5822.73,110,Active
+770,Nova Home Outdoor 0770,Sports & Outdoors,Outdoor,Urban Loom,6727.51,354,Active
+771,Cedar & Clay Yoga 0771,Sports & Outdoors,Yoga,Pulse,1453.7,432,Active
+772,Craftline Learning 0772,Books,Learning,Stride,835.12,476,Active
+773,Pulse Smart Home 0773,Electronics,Smart Home,Northstar,8260.76,393,Active
+774,Craftline Smart Home 0774,Electronics,Smart Home,Northstar,6431.82,21,Active
+775,BluePeak Outdoor 0775,Sports & Outdoors,Outdoor,Cedar & Clay,7807.36,309,Active
+776,Urban Loom Small Appliances 0776,Home & Kitchen,Small Appliances,Cedar & Clay,9765.07,392,Active
+777,Stride Menswear 0777,Fashion,Menswear,Craftline,1801.87,10,Active
+778,Good Earthworks Storage 0778,Home & Kitchen,Storage,Pulse,1185.85,205,Active
+779,Craftline Haircare 0779,Beauty,Haircare,BluePeak,1530.76,103,Active
+780,Paperplane Cookware 0780,Home & Kitchen,Cookware,Stride,8934.47,3,Active
+781,Nova Home Learning 0781,Books,Learning,Mango Tree,863.26,409,Active
+782,Urban Loom Menswear 0782,Fashion,Menswear,Stride,6964.24,72,Active
+783,Mango Tree Audio 0783,Electronics,Audio,Craftline,4843.52,335,Active
+784,Nova Home Skincare 0784,Beauty,Skincare,Stride,1558.15,421,Active
+785,Pulse Menswear 0785,Fashion,Menswear,Nova Home,3129.67,278,Active
+786,Stride Home Decor 0786,Home & Kitchen,Home Decor,Everyday Co,466.06,422,Active
+787,Everyday Co Accessories 0787,Fashion,Accessories,Northstar,1978.61,137,Discontinued
+788,Good Earthworks Footwear 0788,Fashion,Footwear,Urban Loom,2675.76,404,Active
+789,Good Earthworks Fiction 0789,Books,Fiction,Urban Loom,763.16,417,Active
+790,Cedar & Clay Audio 0790,Electronics,Audio,Paperplane,13302.1,308,Active
+791,Craftline Personal Care 0791,Beauty,Personal Care,Urban Loom,1519.48,462,Active
+792,BluePeak Personal Care 0792,Beauty,Personal Care,Paperplane,1749.64,303,Active
+793,BluePeak Small Appliances 0793,Home & Kitchen,Small Appliances,Urban Loom,3100.0,484,Active
+794,Stride Learning 0794,Books,Learning,Northstar,1855.96,198,Active
+795,Nova Home Audio 0795,Electronics,Audio,Cedar & Clay,3050.41,345,Active
+796,Pulse Outdoor 0796,Sports & Outdoors,Outdoor,Pulse,14842.58,31,Active
+797,Stride Personal Care 0797,Beauty,Personal Care,Nova Home,1439.73,35,Active
+798,Urban Loom Children 0798,Books,Children,Everyday Co,1477.74,24,Active
+799,Mango Tree Fiction 0799,Books,Fiction,Craftline,1150.53,477,Discontinued
+800,Good Earthworks Mobile Accessories 0800,Electronics,Mobile Accessories,Nova Home,3592.1,20,Active
+801,Urban Loom Children 0801,Books,Children,Craftline,810.82,181,Discontinued
+802,BluePeak Mobile Accessories 0802,Electronics,Mobile Accessories,BluePeak,3802.87,218,Active
+803,Good Earthworks Home Decor 0803,Home & Kitchen,Home Decor,BluePeak,3143.5,72,Active
+804,Paperplane Audio 0804,Electronics,Audio,Good Earthworks,3163.54,115,Active
+805,Good Earthworks Accessories 0805,Fashion,Accessories,Urban Loom,1421.25,332,Active
+806,Pulse Learning 0806,Books,Learning,Stride,214.04,364,Active
+807,Good Earthworks Personal Care 0807,Beauty,Personal Care,Stride,160.47,446,Active
+808,Stride Small Appliances 0808,Home & Kitchen,Small Appliances,Craftline,10976.33,84,Active
+809,Paperplane Learning 0809,Books,Learning,Mango Tree,1757.25,348,Active
+810,Paperplane Cookware 0810,Home & Kitchen,Cookware,Craftline,6733.74,486,Active
+811,Craftline Haircare 0811,Beauty,Haircare,Paperplane,2323.6,172,Active
+812,Paperplane Learning 0812,Books,Learning,BluePeak,760.83,363,Active
+813,Good Earthworks Skincare 0813,Beauty,Skincare,BluePeak,3785.84,141,Active
+814,BluePeak Children 0814,Books,Children,Urban Loom,1729.52,415,Active
+815,Everyday Co Womenswear 0815,Fashion,Womenswear,Craftline,7770.74,58,Active
+816,Good Earthworks Children 0816,Books,Children,Cedar & Clay,187.17,216,Active
+817,BluePeak Children 0817,Books,Children,Pulse,831.4,396,Active
+818,Nova Home Accessories 0818,Fashion,Accessories,Paperplane,4875.88,287,Active
+819,Mango Tree Skincare 0819,Beauty,Skincare,Nova Home,1768.42,400,Discontinued
+820,Northstar Storage 0820,Home & Kitchen,Storage,Nova Home,307.23,445,Active
+821,Mango Tree Learning 0821,Books,Learning,Urban Loom,1064.29,486,Active
+822,Good Earthworks Menswear 0822,Fashion,Menswear,Paperplane,5721.94,246,Active
+823,Everyday Co Audio 0823,Electronics,Audio,Good Earthworks,4158.62,358,Active
+824,Pulse Small Appliances 0824,Home & Kitchen,Small Appliances,Craftline,4040.68,329,Active
+825,Nova Home Small Appliances 0825,Home & Kitchen,Small Appliances,Northstar,16284.66,152,Active
+826,Craftline Learning 0826,Books,Learning,Urban Loom,1645.9,50,Active
+827,BluePeak Yoga 0827,Sports & Outdoors,Yoga,Paperplane,4126.28,238,Active
+828,Paperplane Smart Home 0828,Electronics,Smart Home,Mango Tree,1454.86,157,Active
+829,Pulse Womenswear 0829,Fashion,Womenswear,Pulse,1982.48,417,Active
+830,BluePeak Smart Home 0830,Electronics,Smart Home,Good Earthworks,11486.39,432,Active
+831,Mango Tree Cookware 0831,Home & Kitchen,Cookware,Cedar & Clay,652.2,320,Active
+832,Mango Tree Footwear 0832,Fashion,Footwear,Good Earthworks,10524.34,341,Discontinued
+833,Cedar & Clay Skincare 0833,Beauty,Skincare,Stride,310.99,123,Active
+834,Urban Loom Yoga 0834,Sports & Outdoors,Yoga,Nova Home,2724.76,92,Active
+835,Nova Home Small Appliances 0835,Home & Kitchen,Small Appliances,Urban Loom,16512.97,205,Active
+836,BluePeak Fiction 0836,Books,Fiction,Pulse,623.16,82,Active
+837,Northstar Fitness 0837,Sports & Outdoors,Fitness,Stride,4532.38,194,Active
+838,Mango Tree Skincare 0838,Beauty,Skincare,Good Earthworks,4352.99,40,Active
+839,Everyday Co Home Decor 0839,Home & Kitchen,Home Decor,Everyday Co,2284.61,267,Active
+840,Pulse Small Appliances 0840,Home & Kitchen,Small Appliances,Paperplane,6739.44,189,Active
+841,Mango Tree Fitness 0841,Sports & Outdoors,Fitness,Pulse,6872.49,57,Active
+842,Urban Loom Haircare 0842,Beauty,Haircare,Craftline,1078.12,358,Discontinued
+843,Cedar & Clay Smart Home 0843,Electronics,Smart Home,Craftline,3749.38,89,Active
+844,Urban Loom Accessories 0844,Fashion,Accessories,Good Earthworks,2529.21,312,Active
+845,BluePeak Audio 0845,Electronics,Audio,Urban Loom,4650.16,110,Active
+846,Mango Tree Haircare 0846,Beauty,Haircare,Pulse,2879.06,94,Active
+847,Pulse Footwear 0847,Fashion,Footwear,Urban Loom,7594.93,439,Active
+848,Paperplane Learning 0848,Books,Learning,Everyday Co,471.99,148,Discontinued
+849,Stride Learning 0849,Books,Learning,BluePeak,1849.24,226,Active
+850,Cedar & Clay Yoga 0850,Sports & Outdoors,Yoga,Stride,2891.53,288,Active
+851,Everyday Co Fiction 0851,Books,Fiction,Craftline,531.72,198,Active
+852,Good Earthworks Small Appliances 0852,Home & Kitchen,Small Appliances,Urban Loom,16681.88,463,Active
+853,Stride Menswear 0853,Fashion,Menswear,Cedar & Clay,3856.07,73,Active
+854,Stride Home Decor 0854,Home & Kitchen,Home Decor,Everyday Co,318.44,364,Active
+855,Paperplane Footwear 0855,Fashion,Footwear,Nova Home,7680.02,364,Active
+856,Craftline Outdoor 0856,Sports & Outdoors,Outdoor,Stride,13731.47,11,Active
+857,Paperplane Computers 0857,Electronics,Computers,Stride,62636.63,99,Active
+858,BluePeak Children 0858,Books,Children,Good Earthworks,1066.72,262,Active
+859,BluePeak Smart Home 0859,Electronics,Smart Home,Good Earthworks,4117.67,466,Active
+860,Nova Home Footwear 0860,Fashion,Footwear,Mango Tree,935.19,34,Discontinued
+861,Good Earthworks Fitness 0861,Sports & Outdoors,Fitness,Nova Home,2077.48,496,Active
+862,Craftline Fitness 0862,Sports & Outdoors,Fitness,Good Earthworks,5500.25,368,Discontinued
+863,Northstar Womenswear 0863,Fashion,Womenswear,Cedar & Clay,3702.98,387,Active
+864,Everyday Co Home Decor 0864,Home & Kitchen,Home Decor,Mango Tree,3988.82,422,Active
+865,Craftline Smart Home 0865,Electronics,Smart Home,BluePeak,11107.81,145,Active
+866,Urban Loom Yoga 0866,Sports & Outdoors,Yoga,Cedar & Clay,1707.86,304,Active
+867,Stride Outdoor 0867,Sports & Outdoors,Outdoor,Everyday Co,3440.59,338,Active
+868,Good Earthworks Small Appliances 0868,Home & Kitchen,Small Appliances,Paperplane,11909.47,255,Active
+869,BluePeak Skincare 0869,Beauty,Skincare,Paperplane,1048.95,247,Active
+870,Northstar Outdoor 0870,Sports & Outdoors,Outdoor,BluePeak,10114.35,115,Active
+871,Good Earthworks Learning 0871,Books,Learning,Cedar & Clay,580.4,305,Active
+872,BluePeak Yoga 0872,Sports & Outdoors,Yoga,Everyday Co,3369.12,374,Active
+873,Paperplane Storage 0873,Home & Kitchen,Storage,Northstar,432.59,425,Active
+874,Good Earthworks Personal Care 0874,Beauty,Personal Care,Craftline,689.35,410,Active
+875,Pulse Outdoor 0875,Sports & Outdoors,Outdoor,BluePeak,11738.17,342,Active
+876,Good Earthworks Cookware 0876,Home & Kitchen,Cookware,Urban Loom,3692.33,371,Active
+877,Cedar & Clay Children 0877,Books,Children,Stride,1367.81,170,Active
+878,Stride Mobile Accessories 0878,Electronics,Mobile Accessories,Everyday Co,2299.64,212,Active
+879,Everyday Co Footwear 0879,Fashion,Footwear,Mango Tree,9138.26,258,Active
+880,BluePeak Cookware 0880,Home & Kitchen,Cookware,Mango Tree,1518.66,169,Active
+881,Pulse Children 0881,Books,Children,Stride,1458.97,275,Active
+882,Mango Tree Computers 0882,Electronics,Computers,Good Earthworks,72487.04,251,Active
+883,Cedar & Clay Haircare 0883,Beauty,Haircare,Stride,1602.45,244,Active
+884,Cedar & Clay Small Appliances 0884,Home & Kitchen,Small Appliances,Good Earthworks,16968.04,44,Active
+885,Craftline Children 0885,Books,Children,Cedar & Clay,572.91,243,Active
+886,Pulse Footwear 0886,Fashion,Footwear,Stride,7204.31,200,Active
+887,Stride Haircare 0887,Beauty,Haircare,Mango Tree,749.83,246,Active
+888,Mango Tree Mobile Accessories 0888,Electronics,Mobile Accessories,BluePeak,4324.55,169,Active
+889,Northstar Menswear 0889,Fashion,Menswear,Pulse,2785.52,384,Active
+890,Craftline Womenswear 0890,Fashion,Womenswear,Mango Tree,6975.59,281,Active
+891,Everyday Co Small Appliances 0891,Home & Kitchen,Small Appliances,Pulse,15599.76,400,Active
+892,Urban Loom Fitness 0892,Sports & Outdoors,Fitness,Mango Tree,4919.09,275,Active
+893,Nova Home Footwear 0893,Fashion,Footwear,Everyday Co,3346.96,192,Active
+894,Urban Loom Home Decor 0894,Home & Kitchen,Home Decor,Urban Loom,3987.08,3,Active
+895,Stride Small Appliances 0895,Home & Kitchen,Small Appliances,Northstar,7193.97,73,Active
+896,Mango Tree Smart Home 0896,Electronics,Smart Home,Nova Home,7630.56,330,Discontinued
+897,Good Earthworks Learning 0897,Books,Learning,Pulse,1349.74,21,Active
+898,Nova Home Outdoor 0898,Sports & Outdoors,Outdoor,BluePeak,12799.21,16,Active
+899,Craftline Skincare 0899,Beauty,Skincare,Mango Tree,4099.85,415,Active
+900,Nova Home Mobile Accessories 0900,Electronics,Mobile Accessories,Everyday Co,907.52,47,Active
+901,Northstar Menswear 0901,Fashion,Menswear,Craftline,4677.02,8,Active
+902,Paperplane Home Decor 0902,Home & Kitchen,Home Decor,Everyday Co,5964.94,468,Active
+903,Nova Home Haircare 0903,Beauty,Haircare,Nova Home,1908.74,276,Active
+904,Pulse Fitness 0904,Sports & Outdoors,Fitness,Mango Tree,817.64,217,Active
+905,Mango Tree Womenswear 0905,Fashion,Womenswear,Everyday Co,366.16,221,Active
+906,Urban Loom Learning 0906,Books,Learning,Cedar & Clay,1647.53,480,Active
+907,Stride Accessories 0907,Fashion,Accessories,Mango Tree,2463.11,80,Active
+908,Urban Loom Personal Care 0908,Beauty,Personal Care,Nova Home,1611.28,440,Active
+909,Cedar & Clay Smart Home 0909,Electronics,Smart Home,Pulse,5599.86,199,Active
+910,Nova Home Womenswear 0910,Fashion,Womenswear,Everyday Co,6787.36,433,Active
+911,Pulse Computers 0911,Electronics,Computers,Cedar & Clay,55311.3,117,Active
+912,Craftline Home Decor 0912,Home & Kitchen,Home Decor,Good Earthworks,3930.4,361,Active
+913,Stride Smart Home 0913,Electronics,Smart Home,BluePeak,916.23,163,Active
+914,Paperplane Storage 0914,Home & Kitchen,Storage,Everyday Co,924.61,56,Active
+915,Everyday Co Accessories 0915,Fashion,Accessories,BluePeak,1286.64,18,Active
+916,Cedar & Clay Children 0916,Books,Children,Paperplane,1640.49,10,Active
+917,Pulse Outdoor 0917,Sports & Outdoors,Outdoor,Northstar,6532.28,8,Active
+918,Paperplane Skincare 0918,Beauty,Skincare,Paperplane,3740.61,305,Discontinued
+919,BluePeak Menswear 0919,Fashion,Menswear,Nova Home,6010.05,459,Active
+920,Northstar Children 0920,Books,Children,Urban Loom,130.3,106,Active
+921,Good Earthworks Menswear 0921,Fashion,Menswear,Everyday Co,3695.29,304,Active
+922,Cedar & Clay Womenswear 0922,Fashion,Womenswear,Nova Home,3848.82,352,Active
+923,Pulse Personal Care 0923,Beauty,Personal Care,Mango Tree,1674.34,289,Active
+924,Cedar & Clay Personal Care 0924,Beauty,Personal Care,Stride,917.23,281,Active
+925,Paperplane Outdoor 0925,Sports & Outdoors,Outdoor,Everyday Co,372.58,414,Active
+926,Craftline Computers 0926,Electronics,Computers,Craftline,9758.0,207,Active
+927,BluePeak Fiction 0927,Books,Fiction,Pulse,745.91,436,Active
+928,Good Earthworks Personal Care 0928,Beauty,Personal Care,Stride,213.93,250,Active
+929,Mango Tree Footwear 0929,Fashion,Footwear,Nova Home,3222.85,356,Active
+930,Good Earthworks Cookware 0930,Home & Kitchen,Cookware,Good Earthworks,3362.5,38,Active
+931,Nova Home Home Decor 0931,Home & Kitchen,Home Decor,Good Earthworks,4489.92,436,Active
+932,Craftline Yoga 0932,Sports & Outdoors,Yoga,Northstar,2797.29,2,Active
+933,Mango Tree Haircare 0933,Beauty,Haircare,BluePeak,2494.08,443,Active
+934,Paperplane Fiction 0934,Books,Fiction,Stride,1195.08,190,Active
+935,Northstar Home Decor 0935,Home & Kitchen,Home Decor,Stride,4792.32,245,Discontinued
+936,Cedar & Clay Fitness 0936,Sports & Outdoors,Fitness,BluePeak,547.99,64,Active
+937,Craftline Accessories 0937,Fashion,Accessories,Good Earthworks,2630.57,463,Active
+938,Paperplane Storage 0938,Home & Kitchen,Storage,Mango Tree,1149.0,25,Active
+939,Pulse Accessories 0939,Fashion,Accessories,Urban Loom,2897.35,9,Active
+940,Stride Home Decor 0940,Home & Kitchen,Home Decor,Mango Tree,3184.57,309,Active
+941,Stride Menswear 0941,Fashion,Menswear,Northstar,2832.1,104,Active
+942,BluePeak Fitness 0942,Sports & Outdoors,Fitness,Craftline,4212.14,222,Active
+943,Good Earthworks Yoga 0943,Sports & Outdoors,Yoga,Everyday Co,2742.74,23,Active
+944,Good Earthworks Haircare 0944,Beauty,Haircare,Nova Home,1482.02,57,Active
+945,Cedar & Clay Fiction 0945,Books,Fiction,Mango Tree,756.72,3,Active
+946,Urban Loom Mobile Accessories 0946,Electronics,Mobile Accessories,BluePeak,4348.12,484,Active
+947,Urban Loom Outdoor 0947,Sports & Outdoors,Outdoor,Stride,2788.85,364,Active
+948,Urban Loom Footwear 0948,Fashion,Footwear,Mango Tree,3015.69,150,Active
+949,Paperplane Small Appliances 0949,Home & Kitchen,Small Appliances,Paperplane,13091.28,479,Active
+950,Urban Loom Fitness 0950,Sports & Outdoors,Fitness,Pulse,11753.89,194,Active
+951,Mango Tree Smart Home 0951,Electronics,Smart Home,Stride,9844.1,356,Active
+952,Northstar Menswear 0952,Fashion,Menswear,Mango Tree,4995.86,473,Discontinued
+953,Mango Tree Smart Home 0953,Electronics,Smart Home,Cedar & Clay,2269.92,196,Active
+954,BluePeak Personal Care 0954,Beauty,Personal Care,Urban Loom,2352.21,319,Active
+955,Stride Small Appliances 0955,Home & Kitchen,Small Appliances,Pulse,3885.35,363,Active
+956,Northstar Outdoor 0956,Sports & Outdoors,Outdoor,Craftline,5290.77,1,Discontinued
+957,Nova Home Outdoor 0957,Sports & Outdoors,Outdoor,Good Earthworks,16335.39,83,Active
+958,Pulse Small Appliances 0958,Home & Kitchen,Small Appliances,Paperplane,5655.07,104,Active
+959,Pulse Audio 0959,Electronics,Audio,Cedar & Clay,9957.63,69,Active
+960,Pulse Children 0960,Books,Children,Cedar & Clay,1005.09,166,Active
+961,Cedar & Clay Footwear 0961,Fashion,Footwear,BluePeak,2854.78,466,Active
+962,Urban Loom Children 0962,Books,Children,Craftline,1316.64,462,Active
+963,Pulse Children 0963,Books,Children,Pulse,1288.75,86,Active
+964,Cedar & Clay Haircare 0964,Beauty,Haircare,Mango Tree,199.18,119,Active
+965,Urban Loom Fiction 0965,Books,Fiction,BluePeak,1154.17,6,Active
+966,Urban Loom Footwear 0966,Fashion,Footwear,Nova Home,9239.82,108,Active
+967,Craftline Skincare 0967,Beauty,Skincare,Nova Home,2201.1,319,Active
+968,Mango Tree Audio 0968,Electronics,Audio,Paperplane,2364.44,395,Active
+969,Craftline Accessories 0969,Fashion,Accessories,Paperplane,180.68,381,Active
+970,Northstar Skincare 0970,Beauty,Skincare,Urban Loom,3905.35,359,Active
+971,Pulse Fiction 0971,Books,Fiction,Urban Loom,1034.11,129,Active
+972,Craftline Personal Care 0972,Beauty,Personal Care,Stride,442.2,112,Active
+973,Urban Loom Outdoor 0973,Sports & Outdoors,Outdoor,Cedar & Clay,5183.03,409,Active
+974,Pulse Smart Home 0974,Electronics,Smart Home,Nova Home,5150.96,323,Active
+975,Nova Home Computers 0975,Electronics,Computers,BluePeak,63021.68,271,Active
+976,Mango Tree Menswear 0976,Fashion,Menswear,Paperplane,3877.11,288,Active
+977,Northstar Yoga 0977,Sports & Outdoors,Yoga,Pulse,1694.71,459,Active
+978,Pulse Footwear 0978,Fashion,Footwear,Stride,7078.69,143,Active
+979,Mango Tree Computers 0979,Electronics,Computers,Nova Home,4645.93,426,Active
+980,Good Earthworks Fitness 0980,Sports & Outdoors,Fitness,Urban Loom,5897.78,34,Active
+981,Good Earthworks Fiction 0981,Books,Fiction,Northstar,1135.69,246,Discontinued
+982,Craftline Yoga 0982,Sports & Outdoors,Yoga,Mango Tree,2690.09,62,Active
+983,Good Earthworks Yoga 0983,Sports & Outdoors,Yoga,Urban Loom,3106.93,380,Active
+984,Nova Home Skincare 0984,Beauty,Skincare,Northstar,3297.19,48,Active
+985,Craftline Home Decor 0985,Home & Kitchen,Home Decor,Cedar & Clay,5547.5,104,Active
+986,Paperplane Mobile Accessories 0986,Electronics,Mobile Accessories,Cedar & Clay,1113.75,467,Active
+987,Urban Loom Personal Care 0987,Beauty,Personal Care,Cedar & Clay,323.27,97,Active
+988,Cedar & Clay Children 0988,Books,Children,Nova Home,1224.09,210,Active
+989,BluePeak Fiction 0989,Books,Fiction,Northstar,229.16,125,Discontinued
+990,Pulse Fitness 0990,Sports & Outdoors,Fitness,BluePeak,11233.75,219,Active
+991,Paperplane Learning 0991,Books,Learning,Mango Tree,1038.81,17,Active
+992,Everyday Co Children 0992,Books,Children,Pulse,872.1,382,Active
+993,Craftline Womenswear 0993,Fashion,Womenswear,Cedar & Clay,428.9,360,Active
+994,Cedar & Clay Womenswear 0994,Fashion,Womenswear,Everyday Co,4702.95,350,Active
+995,Everyday Co Mobile Accessories 0995,Electronics,Mobile Accessories,Good Earthworks,594.19,266,Active
+996,Pulse Outdoor 0996,Sports & Outdoors,Outdoor,Everyday Co,3668.91,157,Active
+997,Pulse Haircare 0997,Beauty,Haircare,Nova Home,2138.08,340,Active
+998,Craftline Cookware 0998,Home & Kitchen,Cookware,Nova Home,7125.68,310,Active
+999,Good Earthworks Footwear 0999,Fashion,Footwear,Northstar,4659.32,291,Active
+1000,Craftline Fiction 1000,Books,Fiction,Stride,981.9,443,Active
+1001,Nova Home Skincare 1001,Beauty,Skincare,Urban Loom,281.07,154,Active
+1002,Mango Tree Menswear 1002,Fashion,Menswear,Everyday Co,5979.14,233,Active
+1003,BluePeak Haircare 1003,Beauty,Haircare,Cedar & Clay,1179.58,281,Active
+1004,Stride Accessories 1004,Fashion,Accessories,Craftline,3320.17,339,Active
+1005,Nova Home Footwear 1005,Fashion,Footwear,Good Earthworks,6035.04,383,Discontinued
+1006,BluePeak Fiction 1006,Books,Fiction,Urban Loom,474.13,207,Active
+1007,Nova Home Fiction 1007,Books,Fiction,Paperplane,230.38,44,Active
+1008,Everyday Co Fiction 1008,Books,Fiction,Stride,486.22,372,Active
+1009,Urban Loom Outdoor 1009,Sports & Outdoors,Outdoor,Cedar & Clay,10322.49,437,Active
+1010,Urban Loom Audio 1010,Electronics,Audio,Northstar,4526.47,290,Active
+1011,Mango Tree Accessories 1011,Fashion,Accessories,Nova Home,2416.97,23,Active
+1012,Everyday Co Small Appliances 1012,Home & Kitchen,Small Appliances,Everyday Co,9748.82,181,Active
+1013,BluePeak Womenswear 1013,Fashion,Womenswear,Mango Tree,8784.55,171,Active
+1014,Everyday Co Fitness 1014,Sports & Outdoors,Fitness,Cedar & Clay,10349.4,219,Active
+1015,Nova Home Personal Care 1015,Beauty,Personal Care,Craftline,443.0,116,Active
+1016,Nova Home Computers 1016,Electronics,Computers,Paperplane,20172.74,115,Active
+1017,BluePeak Storage 1017,Home & Kitchen,Storage,Mango Tree,2721.55,122,Active
+1018,Paperplane Footwear 1018,Fashion,Footwear,Good Earthworks,9695.96,23,Active
+1019,Paperplane Mobile Accessories 1019,Electronics,Mobile Accessories,Paperplane,2399.86,457,Active
+1020,Cedar & Clay Menswear 1020,Fashion,Menswear,Everyday Co,1502.57,160,Active
+1021,Pulse Computers 1021,Electronics,Computers,Urban Loom,45835.14,205,Active
+1022,Good Earthworks Yoga 1022,Sports & Outdoors,Yoga,Craftline,2799.46,127,Active
+1023,Pulse Children 1023,Books,Children,Stride,1524.99,277,Active
+1024,Nova Home Children 1024,Books,Children,Good Earthworks,1654.11,207,Active
+1025,Good Earthworks Footwear 1025,Fashion,Footwear,Stride,2692.61,147,Active
+1026,Cedar & Clay Fiction 1026,Books,Fiction,Paperplane,655.6,335,Discontinued
+1027,Nova Home Menswear 1027,Fashion,Menswear,Cedar & Clay,3358.54,493,Active
+1028,Nova Home Skincare 1028,Beauty,Skincare,Urban Loom,3663.24,405,Active
+1029,Mango Tree Menswear 1029,Fashion,Menswear,Everyday Co,6498.93,487,Active
+1030,Urban Loom Haircare 1030,Beauty,Haircare,Everyday Co,1671.3,282,Active
+1031,Nova Home Storage 1031,Home & Kitchen,Storage,Craftline,1530.03,360,Active
+1032,Pulse Storage 1032,Home & Kitchen,Storage,Pulse,109.49,132,Active
+1033,Nova Home Fiction 1033,Books,Fiction,BluePeak,871.75,202,Active
+1034,Cedar & Clay Personal Care 1034,Beauty,Personal Care,Northstar,794.48,124,Active
+1035,Stride Computers 1035,Electronics,Computers,Urban Loom,46330.52,264,Active
+1036,Everyday Co Fiction 1036,Books,Fiction,Craftline,288.2,495,Active
+1037,Northstar Fiction 1037,Books,Fiction,Cedar & Clay,225.91,436,Active
+1038,Nova Home Haircare 1038,Beauty,Haircare,Craftline,621.03,310,Active
+1039,Pulse Outdoor 1039,Sports & Outdoors,Outdoor,Cedar & Clay,3362.21,62,Active
+1040,BluePeak Footwear 1040,Fashion,Footwear,Urban Loom,7360.15,392,Active
+1041,BluePeak Skincare 1041,Beauty,Skincare,Good Earthworks,3875.31,203,Active
+1042,Pulse Learning 1042,Books,Learning,Cedar & Clay,1637.68,167,Active
+1043,BluePeak Yoga 1043,Sports & Outdoors,Yoga,Craftline,4929.65,348,Active
+1044,BluePeak Cookware 1044,Home & Kitchen,Cookware,Mango Tree,3092.43,173,Active
+1045,Everyday Co Personal Care 1045,Beauty,Personal Care,Pulse,2211.37,322,Active
+1046,Everyday Co Children 1046,Books,Children,Everyday Co,670.04,264,Active
+1047,Paperplane Children 1047,Books,Children,Mango Tree,1486.84,269,Active
+1048,Mango Tree Mobile Accessories 1048,Electronics,Mobile Accessories,Paperplane,1205.67,159,Active
+1049,Urban Loom Accessories 1049,Fashion,Accessories,Stride,1078.06,9,Active
+1050,Urban Loom Cookware 1050,Home & Kitchen,Cookware,Mango Tree,6917.03,131,Active
+1051,Stride Haircare 1051,Beauty,Haircare,Paperplane,941.38,78,Active
+1052,Paperplane Skincare 1052,Beauty,Skincare,Cedar & Clay,2293.62,243,Active
+1053,Northstar Mobile Accessories 1053,Electronics,Mobile Accessories,Paperplane,654.83,230,Active
+1054,Urban Loom Mobile Accessories 1054,Electronics,Mobile Accessories,Good Earthworks,453.77,44,Active
+1055,Pulse Skincare 1055,Beauty,Skincare,Mango Tree,2358.52,386,Discontinued
+1056,Craftline Storage 1056,Home & Kitchen,Storage,Everyday Co,2097.13,385,Active
+1057,Mango Tree Mobile Accessories 1057,Electronics,Mobile Accessories,Cedar & Clay,1402.25,42,Active
+1058,Nova Home Skincare 1058,Beauty,Skincare,Nova Home,2537.41,215,Active
+1059,BluePeak Footwear 1059,Fashion,Footwear,Northstar,7097.33,202,Active
+1060,Mango Tree Fiction 1060,Books,Fiction,Stride,763.8,185,Active
+1061,BluePeak Yoga 1061,Sports & Outdoors,Yoga,Stride,2206.28,366,Active
+1062,BluePeak Menswear 1062,Fashion,Menswear,Mango Tree,2312.22,79,Active
+1063,Urban Loom Storage 1063,Home & Kitchen,Storage,Pulse,1347.16,371,Active
+1064,Northstar Menswear 1064,Fashion,Menswear,Craftline,991.41,218,Active
+1065,Mango Tree Fitness 1065,Sports & Outdoors,Fitness,BluePeak,10636.75,271,Active
+1066,Pulse Fiction 1066,Books,Fiction,Northstar,741.42,339,Active
+1067,Paperplane Children 1067,Books,Children,Craftline,1273.01,207,Active
+1068,Cedar & Clay Footwear 1068,Fashion,Footwear,Cedar & Clay,1561.4,357,Active
+1069,Pulse Personal Care 1069,Beauty,Personal Care,Pulse,2263.5,334,Active
+1070,Urban Loom Personal Care 1070,Beauty,Personal Care,Cedar & Clay,776.18,161,Active
+1071,Cedar & Clay Storage 1071,Home & Kitchen,Storage,Northstar,491.64,190,Active
+1072,Craftline Small Appliances 1072,Home & Kitchen,Small Appliances,Everyday Co,12810.02,192,Active
+1073,Urban Loom Audio 1073,Electronics,Audio,Stride,5921.71,221,Active
+1074,Pulse Womenswear 1074,Fashion,Womenswear,Nova Home,8009.02,70,Active
+1075,Paperplane Haircare 1075,Beauty,Haircare,Nova Home,1176.18,152,Active
+1076,Good Earthworks Personal Care 1076,Beauty,Personal Care,Nova Home,389.22,317,Active
+1077,BluePeak Womenswear 1077,Fashion,Womenswear,Nova Home,8597.95,37,Active
+1078,Northstar Smart Home 1078,Electronics,Smart Home,Pulse,7449.44,170,Active
+1079,Everyday Co Menswear 1079,Fashion,Menswear,Urban Loom,1076.04,70,Active
+1080,Mango Tree Haircare 1080,Beauty,Haircare,Northstar,1107.11,496,Active
+1081,BluePeak Yoga 1081,Sports & Outdoors,Yoga,Urban Loom,1315.3,92,Active
+1082,BluePeak Accessories 1082,Fashion,Accessories,Mango Tree,4784.34,91,Active
+1083,Craftline Home Decor 1083,Home & Kitchen,Home Decor,Craftline,5016.49,144,Active
+1084,Northstar Smart Home 1084,Electronics,Smart Home,Craftline,6715.88,354,Active
+1085,Cedar & Clay Footwear 1085,Fashion,Footwear,Craftline,5613.89,73,Active
+1086,Mango Tree Menswear 1086,Fashion,Menswear,Urban Loom,406.76,329,Active
+1087,Nova Home Children 1087,Books,Children,Mango Tree,1686.61,482,Active
+1088,Paperplane Yoga 1088,Sports & Outdoors,Yoga,Northstar,331.5,319,Active
+1089,Northstar Personal Care 1089,Beauty,Personal Care,Paperplane,1804.43,62,Discontinued
+1090,Cedar & Clay Footwear 1090,Fashion,Footwear,Nova Home,10035.81,321,Active
+1091,Cedar & Clay Haircare 1091,Beauty,Haircare,Everyday Co,1041.16,427,Active
+1092,Good Earthworks Footwear 1092,Fashion,Footwear,Good Earthworks,1100.63,303,Active
+1093,Craftline Smart Home 1093,Electronics,Smart Home,Urban Loom,6193.4,179,Active
+1094,Nova Home Computers 1094,Electronics,Computers,Nova Home,13706.55,72,Active
+1095,Paperplane Fiction 1095,Books,Fiction,Good Earthworks,151.17,208,Active
+1096,Cedar & Clay Learning 1096,Books,Learning,Urban Loom,878.2,147,Active
+1097,Good Earthworks Small Appliances 1097,Home & Kitchen,Small Appliances,Mango Tree,3526.94,199,Active
+1098,Cedar & Clay Haircare 1098,Beauty,Haircare,Good Earthworks,1198.08,102,Active
+1099,Craftline Cookware 1099,Home & Kitchen,Cookware,Pulse,2630.03,351,Active
+1100,Good Earthworks Womenswear 1100,Fashion,Womenswear,Good Earthworks,2939.98,467,Active
+1101,Everyday Co Skincare 1101,Beauty,Skincare,Northstar,930.04,323,Active
+1102,Good Earthworks Fitness 1102,Sports & Outdoors,Fitness,Everyday Co,6287.2,12,Active
+1103,Stride Yoga 1103,Sports & Outdoors,Yoga,Stride,3705.78,40,Active
+1104,Pulse Fiction 1104,Books,Fiction,Urban Loom,1172.52,81,Active
+1105,Craftline Haircare 1105,Beauty,Haircare,Northstar,2477.91,466,Discontinued
+1106,Cedar & Clay Skincare 1106,Beauty,Skincare,Stride,685.26,243,Active
+1107,Cedar & Clay Outdoor 1107,Sports & Outdoors,Outdoor,Everyday Co,10502.34,113,Active
+1108,Pulse Accessories 1108,Fashion,Accessories,Urban Loom,1602.15,499,Active
+1109,Cedar & Clay Accessories 1109,Fashion,Accessories,BluePeak,3089.88,492,Active
+1110,Good Earthworks Storage 1110,Home & Kitchen,Storage,Everyday Co,327.06,87,Active
+1111,Craftline Cookware 1111,Home & Kitchen,Cookware,Stride,5251.66,442,Active
+1112,Paperplane Smart Home 1112,Electronics,Smart Home,Mango Tree,4301.74,187,Active
+1113,Paperplane Cookware 1113,Home & Kitchen,Cookware,Northstar,3872.69,491,Active
+1114,Good Earthworks Personal Care 1114,Beauty,Personal Care,Good Earthworks,1740.15,416,Active
+1115,Mango Tree Storage 1115,Home & Kitchen,Storage,Stride,2370.96,139,Discontinued
+1116,Northstar Yoga 1116,Sports & Outdoors,Yoga,Northstar,3164.57,327,Active
+1117,Stride Haircare 1117,Beauty,Haircare,Everyday Co,1031.5,84,Active
+1118,Pulse Menswear 1118,Fashion,Menswear,Stride,6672.46,0,Active
+1119,Everyday Co Accessories 1119,Fashion,Accessories,Cedar & Clay,1103.42,313,Active
+1120,Nova Home Skincare 1120,Beauty,Skincare,Cedar & Clay,4126.73,405,Active
+1121,BluePeak Fiction 1121,Books,Fiction,Pulse,926.4,73,Active
+1122,Cedar & Clay Storage 1122,Home & Kitchen,Storage,Everyday Co,2910.43,381,Active
+1123,Pulse Footwear 1123,Fashion,Footwear,Pulse,1938.15,306,Discontinued
+1124,Cedar & Clay Smart Home 1124,Electronics,Smart Home,Everyday Co,3310.16,204,Active
+1125,BluePeak Fitness 1125,Sports & Outdoors,Fitness,Craftline,3541.47,0,Active
+1126,Craftline Learning 1126,Books,Learning,Northstar,1018.8,465,Active
+1127,Urban Loom Personal Care 1127,Beauty,Personal Care,Pulse,1845.23,157,Active
+1128,Craftline Mobile Accessories 1128,Electronics,Mobile Accessories,Nova Home,255.48,225,Active
+1129,Mango Tree Menswear 1129,Fashion,Menswear,Nova Home,5244.01,420,Active
+1130,Craftline Skincare 1130,Beauty,Skincare,Urban Loom,1011.11,92,Active
+1131,Northstar Accessories 1131,Fashion,Accessories,Paperplane,4839.47,117,Active
+1132,Everyday Co Outdoor 1132,Sports & Outdoors,Outdoor,Paperplane,12221.77,174,Active
+1133,Urban Loom Storage 1133,Home & Kitchen,Storage,Urban Loom,1464.82,149,Active
+1134,Pulse Haircare 1134,Beauty,Haircare,Northstar,590.85,83,Active
+1135,Mango Tree Footwear 1135,Fashion,Footwear,Craftline,8572.12,426,Active
+1136,Cedar & Clay Skincare 1136,Beauty,Skincare,Craftline,1495.01,6,Active
+1137,Mango Tree Haircare 1137,Beauty,Haircare,Good Earthworks,1827.78,145,Active
+1138,Cedar & Clay Outdoor 1138,Sports & Outdoors,Outdoor,Craftline,8933.09,270,Discontinued
+1139,Pulse Accessories 1139,Fashion,Accessories,Cedar & Clay,3503.62,428,Active
+1140,Craftline Learning 1140,Books,Learning,BluePeak,631.1,2,Active
+1141,Good Earthworks Fiction 1141,Books,Fiction,Nova Home,681.72,298,Active
+1142,Pulse Yoga 1142,Sports & Outdoors,Yoga,BluePeak,1145.07,187,Active
+1143,Northstar Children 1143,Books,Children,Nova Home,602.55,223,Active
+1144,Pulse Mobile Accessories 1144,Electronics,Mobile Accessories,Mango Tree,3789.06,329,Active
+1145,Cedar & Clay Audio 1145,Electronics,Audio,Everyday Co,11623.59,183,Active
+1146,Mango Tree Computers 1146,Electronics,Computers,Stride,30893.02,159,Active
+1147,Everyday Co Children 1147,Books,Children,Urban Loom,671.88,284,Active
+1148,Nova Home Home Decor 1148,Home & Kitchen,Home Decor,Everyday Co,3454.81,89,Active
+1149,Good Earthworks Home Decor 1149,Home & Kitchen,Home Decor,BluePeak,2008.37,445,Active
+1150,Mango Tree Mobile Accessories 1150,Electronics,Mobile Accessories,BluePeak,2774.19,420,Active
+1151,Urban Loom Cookware 1151,Home & Kitchen,Cookware,Craftline,7876.15,494,Discontinued
+1152,Paperplane Cookware 1152,Home & Kitchen,Cookware,BluePeak,6138.21,224,Active
+1153,Urban Loom Learning 1153,Books,Learning,Urban Loom,938.95,251,Active
+1154,Craftline Mobile Accessories 1154,Electronics,Mobile Accessories,Nova Home,688.31,276,Active
+1155,Mango Tree Fiction 1155,Books,Fiction,Cedar & Clay,170.42,455,Active
+1156,Good Earthworks Accessories 1156,Fashion,Accessories,BluePeak,925.48,166,Active
+1157,Good Earthworks Haircare 1157,Beauty,Haircare,Mango Tree,2681.26,434,Active
+1158,Stride Yoga 1158,Sports & Outdoors,Yoga,Pulse,1783.55,240,Active
+1159,Pulse Audio 1159,Electronics,Audio,Craftline,9724.92,264,Active
+1160,Nova Home Storage 1160,Home & Kitchen,Storage,Urban Loom,2637.45,432,Active
+1161,Northstar Learning 1161,Books,Learning,Northstar,2471.43,157,Active
+1162,Craftline Children 1162,Books,Children,Good Earthworks,954.59,497,Active
+1163,Stride Outdoor 1163,Sports & Outdoors,Outdoor,BluePeak,2816.51,459,Active
+1164,Pulse Fiction 1164,Books,Fiction,Stride,135.15,162,Active
+1165,Nova Home Fiction 1165,Books,Fiction,Urban Loom,648.98,357,Discontinued
+1166,Stride Yoga 1166,Sports & Outdoors,Yoga,BluePeak,3349.23,335,Active
+1167,Mango Tree Audio 1167,Electronics,Audio,Craftline,5600.18,305,Active
+1168,BluePeak Computers 1168,Electronics,Computers,Everyday Co,72365.49,500,Active
+1169,Cedar & Clay Fitness 1169,Sports & Outdoors,Fitness,Northstar,9878.01,412,Active
+1170,Northstar Accessories 1170,Fashion,Accessories,Stride,4148.23,414,Active
+1171,Cedar & Clay Outdoor 1171,Sports & Outdoors,Outdoor,Urban Loom,14228.21,0,Active
+1172,BluePeak Footwear 1172,Fashion,Footwear,Northstar,6374.28,43,Active
+1173,Mango Tree Learning 1173,Books,Learning,Paperplane,416.97,486,Active
+1174,Craftline Yoga 1174,Sports & Outdoors,Yoga,Urban Loom,3735.2,385,Active
+1175,Craftline Fitness 1175,Sports & Outdoors,Fitness,Cedar & Clay,4271.09,282,Active
+1176,Good Earthworks Yoga 1176,Sports & Outdoors,Yoga,Paperplane,2751.7,99,Active
+1177,Urban Loom Home Decor 1177,Home & Kitchen,Home Decor,Northstar,4069.71,303,Active
+1178,Pulse Footwear 1178,Fashion,Footwear,Everyday Co,2346.23,53,Active
+1179,Stride Outdoor 1179,Sports & Outdoors,Outdoor,Good Earthworks,1148.4,262,Active
+1180,Northstar Accessories 1180,Fashion,Accessories,BluePeak,221.98,444,Active
+1181,Craftline Storage 1181,Home & Kitchen,Storage,Urban Loom,393.05,164,Active
+1182,Cedar & Clay Learning 1182,Books,Learning,Mango Tree,693.65,299,Active
+1183,Good Earthworks Skincare 1183,Beauty,Skincare,Nova Home,2531.27,217,Active
+1184,Everyday Co Audio 1184,Electronics,Audio,Urban Loom,17180.5,85,Active
+1185,BluePeak Accessories 1185,Fashion,Accessories,Urban Loom,3951.66,154,Active
+1186,Nova Home Home Decor 1186,Home & Kitchen,Home Decor,Cedar & Clay,3836.11,432,Active
+1187,Northstar Outdoor 1187,Sports & Outdoors,Outdoor,Pulse,9669.61,485,Active
+1188,Stride Small Appliances 1188,Home & Kitchen,Small Appliances,Northstar,14019.43,363,Active
+1189,BluePeak Yoga 1189,Sports & Outdoors,Yoga,Pulse,4622.27,335,Active
+1190,Northstar Yoga 1190,Sports & Outdoors,Yoga,Stride,3258.89,240,Active
+1191,BluePeak Home Decor 1191,Home & Kitchen,Home Decor,Paperplane,436.76,85,Active
+1192,Pulse Children 1192,Books,Children,Northstar,1304.79,339,Discontinued
+1193,Pulse Learning 1193,Books,Learning,Mango Tree,1340.8,500,Active
+1194,Cedar & Clay Cookware 1194,Home & Kitchen,Cookware,Cedar & Clay,3072.16,367,Active
+1195,Good Earthworks Learning 1195,Books,Learning,Northstar,610.97,258,Active
+1196,Good Earthworks Footwear 1196,Fashion,Footwear,BluePeak,1925.4,104,Active
+1197,Pulse Smart Home 1197,Electronics,Smart Home,Paperplane,11116.93,199,Active
+1198,Everyday Co Computers 1198,Electronics,Computers,Nova Home,69583.68,121,Active
+1199,Paperplane Skincare 1199,Beauty,Skincare,Paperplane,1860.28,452,Active
+1200,Everyday Co Fiction 1200,Books,Fiction,Craftline,1143.07,375,Active
+1201,Cedar & Clay Home Decor 1201,Home & Kitchen,Home Decor,Cedar & Clay,1986.43,258,Active
+1202,Northstar Small Appliances 1202,Home & Kitchen,Small Appliances,Paperplane,10476.69,457,Active
+1203,Good Earthworks Yoga 1203,Sports & Outdoors,Yoga,Stride,2075.71,185,Active
+1204,Good Earthworks Outdoor 1204,Sports & Outdoors,Outdoor,Urban Loom,4894.05,378,Active
+1205,BluePeak Fiction 1205,Books,Fiction,Good Earthworks,268.68,426,Active
+1206,Stride Small Appliances 1206,Home & Kitchen,Small Appliances,BluePeak,13876.79,362,Active
+1207,Craftline Smart Home 1207,Electronics,Smart Home,Urban Loom,2578.53,252,Active
+1208,Good Earthworks Fiction 1208,Books,Fiction,Mango Tree,242.25,59,Active
+1209,Stride Womenswear 1209,Fashion,Womenswear,Urban Loom,4970.86,223,Active
+1210,Nova Home Smart Home 1210,Electronics,Smart Home,Craftline,2931.81,135,Active
+1211,Mango Tree Yoga 1211,Sports & Outdoors,Yoga,Urban Loom,1497.97,188,Active
+1212,Stride Home Decor 1212,Home & Kitchen,Home Decor,Mango Tree,2704.9,41,Active
+1213,Stride Personal Care 1213,Beauty,Personal Care,BluePeak,1560.13,490,Active
+1214,Northstar Smart Home 1214,Electronics,Smart Home,Stride,7527.12,64,Discontinued
+1215,BluePeak Fitness 1215,Sports & Outdoors,Fitness,Cedar & Clay,9383.86,444,Active
+1216,Nova Home Outdoor 1216,Sports & Outdoors,Outdoor,Nova Home,10343.19,460,Active
+1217,Stride Mobile Accessories 1217,Electronics,Mobile Accessories,Mango Tree,2612.45,419,Active
+1218,Good Earthworks Home Decor 1218,Home & Kitchen,Home Decor,Cedar & Clay,941.14,481,Active
+1219,BluePeak Children 1219,Books,Children,Cedar & Clay,1434.26,274,Active
+1220,Paperplane Outdoor 1220,Sports & Outdoors,Outdoor,Mango Tree,16206.91,92,Active
+1221,Cedar & Clay Computers 1221,Electronics,Computers,Stride,82860.19,144,Active
+1222,Nova Home Fitness 1222,Sports & Outdoors,Fitness,Nova Home,9092.77,32,Active
+1223,Good Earthworks Personal Care 1223,Beauty,Personal Care,Cedar & Clay,236.35,158,Active
+1224,Urban Loom Fiction 1224,Books,Fiction,Everyday Co,687.49,453,Active
+1225,Pulse Cookware 1225,Home & Kitchen,Cookware,Cedar & Clay,5911.29,55,Active
+1226,BluePeak Skincare 1226,Beauty,Skincare,Good Earthworks,801.46,110,Active
+1227,Cedar & Clay Mobile Accessories 1227,Electronics,Mobile Accessories,Craftline,1013.58,396,Active
+1228,Good Earthworks Footwear 1228,Fashion,Footwear,Good Earthworks,1815.88,295,Active
+1229,Stride Womenswear 1229,Fashion,Womenswear,Northstar,5818.22,283,Active
+1230,BluePeak Fitness 1230,Sports & Outdoors,Fitness,Good Earthworks,6824.98,82,Active
+1231,BluePeak Fitness 1231,Sports & Outdoors,Fitness,Mango Tree,11716.81,217,Active
+1232,Stride Computers 1232,Electronics,Computers,Good Earthworks,15082.59,312,Active
+1233,Northstar Yoga 1233,Sports & Outdoors,Yoga,Stride,2651.62,363,Active
+1234,Good Earthworks Footwear 1234,Fashion,Footwear,Urban Loom,6844.0,303,Active
+1235,Good Earthworks Menswear 1235,Fashion,Menswear,Paperplane,4260.99,418,Active
+1236,BluePeak Computers 1236,Electronics,Computers,Urban Loom,14785.56,382,Active
+1237,Pulse Menswear 1237,Fashion,Menswear,Cedar & Clay,4966.91,246,Active
+1238,Nova Home Smart Home 1238,Electronics,Smart Home,Northstar,5084.55,34,Active
+1239,BluePeak Fiction 1239,Books,Fiction,Stride,332.86,412,Active
+1240,Good Earthworks Learning 1240,Books,Learning,Cedar & Clay,1220.62,288,Active
+1241,Good Earthworks Small Appliances 1241,Home & Kitchen,Small Appliances,Good Earthworks,11218.35,55,Active
+1242,Northstar Fiction 1242,Books,Fiction,BluePeak,700.43,162,Active
+1243,Northstar Fitness 1243,Sports & Outdoors,Fitness,Good Earthworks,10317.16,31,Active
+1244,Good Earthworks Learning 1244,Books,Learning,Mango Tree,464.78,54,Active
+1245,Craftline Cookware 1245,Home & Kitchen,Cookware,Urban Loom,3015.65,285,Active
+1246,Mango Tree Mobile Accessories 1246,Electronics,Mobile Accessories,Mango Tree,514.15,188,Active
+1247,Everyday Co Audio 1247,Electronics,Audio,Stride,17239.01,331,Active
+1248,Craftline Home Decor 1248,Home & Kitchen,Home Decor,Craftline,4449.53,110,Active
+1249,Everyday Co Personal Care 1249,Beauty,Personal Care,Good Earthworks,1784.25,337,Active
+1250,Northstar Personal Care 1250,Beauty,Personal Care,Everyday Co,539.4,132,Discontinued
+1251,Northstar Fiction 1251,Books,Fiction,Urban Loom,356.2,192,Active
+1252,Good Earthworks Fiction 1252,Books,Fiction,Northstar,679.7,365,Active
+1253,Pulse Storage 1253,Home & Kitchen,Storage,Good Earthworks,1962.38,104,Active
+1254,Everyday Co Yoga 1254,Sports & Outdoors,Yoga,Good Earthworks,2491.9,159,Active
+1255,Stride Cookware 1255,Home & Kitchen,Cookware,Nova Home,4977.14,465,Active
+1256,Nova Home Footwear 1256,Fashion,Footwear,Paperplane,8980.27,34,Active
+1257,Northstar Storage 1257,Home & Kitchen,Storage,Good Earthworks,1476.0,55,Active
+1258,Nova Home Fitness 1258,Sports & Outdoors,Fitness,Northstar,7887.69,365,Active
+1259,Good Earthworks Footwear 1259,Fashion,Footwear,BluePeak,7627.95,343,Active
+1260,BluePeak Mobile Accessories 1260,Electronics,Mobile Accessories,Urban Loom,3282.71,17,Active
+1261,Urban Loom Smart Home 1261,Electronics,Smart Home,Mango Tree,3405.68,92,Discontinued
+1262,Urban Loom Womenswear 1262,Fashion,Womenswear,Paperplane,5213.76,105,Active
+1263,Cedar & Clay Fitness 1263,Sports & Outdoors,Fitness,Nova Home,6270.14,336,Active
+1264,Nova Home Skincare 1264,Beauty,Skincare,BluePeak,2032.99,349,Active
+1265,Craftline Fitness 1265,Sports & Outdoors,Fitness,Mango Tree,8270.7,99,Active
+1266,Nova Home Yoga 1266,Sports & Outdoors,Yoga,Stride,1783.05,411,Discontinued
+1267,BluePeak Children 1267,Books,Children,Stride,1515.43,398,Active
+1268,Nova Home Fiction 1268,Books,Fiction,Cedar & Clay,1068.2,391,Active
+1269,Nova Home Skincare 1269,Beauty,Skincare,BluePeak,3781.64,192,Active
+1270,Cedar & Clay Fitness 1270,Sports & Outdoors,Fitness,Urban Loom,5228.1,323,Active
+1271,Stride Cookware 1271,Home & Kitchen,Cookware,Mango Tree,455.04,139,Active
+1272,Paperplane Mobile Accessories 1272,Electronics,Mobile Accessories,Stride,2724.91,159,Active
+1273,Nova Home Personal Care 1273,Beauty,Personal Care,Craftline,93.77,475,Active
+1274,Mango Tree Home Decor 1274,Home & Kitchen,Home Decor,Northstar,5927.95,380,Active
+1275,Nova Home Cookware 1275,Home & Kitchen,Cookware,Mango Tree,7794.65,158,Active
+1276,Northstar Outdoor 1276,Sports & Outdoors,Outdoor,BluePeak,14608.77,329,Active
+1277,Everyday Co Learning 1277,Books,Learning,Stride,1237.66,434,Active
+1278,Craftline Audio 1278,Electronics,Audio,Paperplane,12209.86,23,Discontinued
+1279,Cedar & Clay Haircare 1279,Beauty,Haircare,Craftline,1634.45,178,Active
+1280,Paperplane Personal Care 1280,Beauty,Personal Care,Nova Home,2283.46,195,Active
+1281,Mango Tree Outdoor 1281,Sports & Outdoors,Outdoor,Everyday Co,4566.69,153,Active
+1282,Craftline Learning 1282,Books,Learning,Craftline,402.42,154,Discontinued
+1283,Cedar & Clay Skincare 1283,Beauty,Skincare,BluePeak,3293.47,34,Active
+1284,Northstar Outdoor 1284,Sports & Outdoors,Outdoor,Nova Home,13115.48,310,Active
+1285,Good Earthworks Storage 1285,Home & Kitchen,Storage,Cedar & Clay,353.91,89,Active
+1286,Cedar & Clay Footwear 1286,Fashion,Footwear,Urban Loom,8212.65,478,Active
+1287,Everyday Co Yoga 1287,Sports & Outdoors,Yoga,Good Earthworks,3912.86,209,Active
+1288,Paperplane Footwear 1288,Fashion,Footwear,Pulse,8119.82,275,Active
+1289,Pulse Accessories 1289,Fashion,Accessories,BluePeak,1705.0,478,Active
+1290,Pulse Accessories 1290,Fashion,Accessories,Urban Loom,207.49,375,Active
+1291,Northstar Cookware 1291,Home & Kitchen,Cookware,Cedar & Clay,4670.39,418,Active
+1292,Good Earthworks Fitness 1292,Sports & Outdoors,Fitness,Craftline,784.67,95,Active
+1293,Northstar Learning 1293,Books,Learning,Urban Loom,282.5,451,Active
+1294,Nova Home Fitness 1294,Sports & Outdoors,Fitness,Good Earthworks,1436.59,155,Active
+1295,Stride Fiction 1295,Books,Fiction,Pulse,1190.84,248,Active
+1296,Cedar & Clay Yoga 1296,Sports & Outdoors,Yoga,Nova Home,2927.02,256,Active
+1297,Pulse Learning 1297,Books,Learning,Cedar & Clay,950.32,80,Active
+1298,Nova Home Fiction 1298,Books,Fiction,Everyday Co,994.61,330,Active
+1299,Stride Audio 1299,Electronics,Audio,BluePeak,10825.05,365,Active
+1300,Urban Loom Storage 1300,Home & Kitchen,Storage,Paperplane,1409.2,77,Active
+1301,Mango Tree Children 1301,Books,Children,Pulse,429.04,255,Active
+1302,Northstar Menswear 1302,Fashion,Menswear,Northstar,2395.4,82,Active
+1303,Nova Home Home Decor 1303,Home & Kitchen,Home Decor,Northstar,3881.92,267,Active
+1304,Cedar & Clay Haircare 1304,Beauty,Haircare,Nova Home,2522.73,333,Discontinued
+1305,Good Earthworks Skincare 1305,Beauty,Skincare,Cedar & Clay,2605.8,248,Active
+1306,Northstar Yoga 1306,Sports & Outdoors,Yoga,Stride,4267.7,433,Active
+1307,Cedar & Clay Skincare 1307,Beauty,Skincare,Everyday Co,1856.25,272,Active
+1308,Mango Tree Audio 1308,Electronics,Audio,Cedar & Clay,6815.77,487,Active
+1309,BluePeak Fiction 1309,Books,Fiction,Nova Home,868.97,482,Active
+1310,Craftline Children 1310,Books,Children,Mango Tree,277.39,251,Active
+1311,Stride Children 1311,Books,Children,Northstar,316.92,302,Active
+1312,BluePeak Computers 1312,Electronics,Computers,Stride,83826.74,493,Active
+1313,Stride Computers 1313,Electronics,Computers,Nova Home,35212.68,62,Active
+1314,Nova Home Children 1314,Books,Children,Urban Loom,270.97,417,Active
+1315,Good Earthworks Personal Care 1315,Beauty,Personal Care,Craftline,548.82,182,Active
+1316,Paperplane Audio 1316,Electronics,Audio,Stride,2196.04,422,Active
+1317,Stride Menswear 1317,Fashion,Menswear,Everyday Co,3331.94,238,Active
+1318,Pulse Womenswear 1318,Fashion,Womenswear,Paperplane,1223.92,439,Active
+1319,Paperplane Personal Care 1319,Beauty,Personal Care,Northstar,2274.43,394,Active
+1320,Urban Loom Outdoor 1320,Sports & Outdoors,Outdoor,Craftline,8101.37,34,Active
+1321,Mango Tree Haircare 1321,Beauty,Haircare,Urban Loom,1166.43,83,Active
+1322,Mango Tree Small Appliances 1322,Home & Kitchen,Small Appliances,Cedar & Clay,8009.43,35,Active
+1323,Good Earthworks Cookware 1323,Home & Kitchen,Cookware,Stride,2350.41,428,Active
+1324,Everyday Co Skincare 1324,Beauty,Skincare,BluePeak,1425.62,57,Active
+1325,Pulse Children 1325,Books,Children,BluePeak,1335.93,485,Active
+1326,Northstar Mobile Accessories 1326,Electronics,Mobile Accessories,Good Earthworks,679.41,311,Active
+1327,Pulse Fitness 1327,Sports & Outdoors,Fitness,Pulse,2410.19,37,Active
+1328,Pulse Computers 1328,Electronics,Computers,Urban Loom,16821.09,362,Active
+1329,Northstar Learning 1329,Books,Learning,Urban Loom,1993.99,464,Active
+1330,Everyday Co Storage 1330,Home & Kitchen,Storage,BluePeak,925.38,487,Active
+1331,Paperplane Womenswear 1331,Fashion,Womenswear,Nova Home,5101.41,158,Active
+1332,BluePeak Fiction 1332,Books,Fiction,Cedar & Clay,1043.86,259,Active
+1333,Good Earthworks Home Decor 1333,Home & Kitchen,Home Decor,Northstar,5982.59,330,Active
+1334,Everyday Co Yoga 1334,Sports & Outdoors,Yoga,BluePeak,1915.3,351,Active
+1335,Everyday Co Smart Home 1335,Electronics,Smart Home,Mango Tree,3807.31,138,Active
+1336,Nova Home Smart Home 1336,Electronics,Smart Home,Cedar & Clay,5609.71,308,Active
+1337,Paperplane Mobile Accessories 1337,Electronics,Mobile Accessories,Cedar & Clay,2218.08,366,Active
+1338,Northstar Smart Home 1338,Electronics,Smart Home,Paperplane,9026.08,199,Active
+1339,Urban Loom Home Decor 1339,Home & Kitchen,Home Decor,Northstar,5521.74,35,Active
+1340,Mango Tree Yoga 1340,Sports & Outdoors,Yoga,Craftline,2764.4,93,Active
+1341,Nova Home Children 1341,Books,Children,Good Earthworks,1103.96,25,Active
+1342,Paperplane Children 1342,Books,Children,Pulse,1353.11,112,Active
+1343,Craftline Accessories 1343,Fashion,Accessories,Craftline,4652.85,442,Active
+1344,Pulse Mobile Accessories 1344,Electronics,Mobile Accessories,Everyday Co,1886.42,373,Active
+1345,Everyday Co Yoga 1345,Sports & Outdoors,Yoga,Northstar,481.05,440,Active
+1346,Nova Home Small Appliances 1346,Home & Kitchen,Small Appliances,Craftline,16913.46,303,Discontinued
+1347,Nova Home Haircare 1347,Beauty,Haircare,BluePeak,1997.94,58,Active
+1348,Good Earthworks Womenswear 1348,Fashion,Womenswear,Cedar & Clay,4885.71,464,Active
+1349,Urban Loom Audio 1349,Electronics,Audio,Stride,11021.17,137,Active
+1350,Good Earthworks Audio 1350,Electronics,Audio,Mango Tree,13649.31,126,Active
+1351,Northstar Personal Care 1351,Beauty,Personal Care,Cedar & Clay,1810.99,432,Active
+1352,Craftline Learning 1352,Books,Learning,Northstar,1390.72,198,Active
+1353,Craftline Small Appliances 1353,Home & Kitchen,Small Appliances,Pulse,9124.21,364,Active
+1354,Stride Fiction 1354,Books,Fiction,Mango Tree,674.93,268,Active
+1355,Craftline Smart Home 1355,Electronics,Smart Home,BluePeak,4749.55,459,Active
+1356,BluePeak Menswear 1356,Fashion,Menswear,Nova Home,4791.05,390,Active
+1357,Pulse Fiction 1357,Books,Fiction,Northstar,499.81,49,Active
+1358,Urban Loom Personal Care 1358,Beauty,Personal Care,Paperplane,104.29,330,Active
+1359,Urban Loom Personal Care 1359,Beauty,Personal Care,Stride,1260.91,16,Discontinued
+1360,Cedar & Clay Home Decor 1360,Home & Kitchen,Home Decor,Craftline,5069.33,225,Active
+1361,Paperplane Personal Care 1361,Beauty,Personal Care,Craftline,2248.7,399,Active
+1362,Craftline Skincare 1362,Beauty,Skincare,Cedar & Clay,211.6,64,Active
+1363,Nova Home Fiction 1363,Books,Fiction,BluePeak,832.52,100,Active
+1364,Stride Small Appliances 1364,Home & Kitchen,Small Appliances,Good Earthworks,9139.76,171,Active
+1365,Urban Loom Mobile Accessories 1365,Electronics,Mobile Accessories,Paperplane,639.64,24,Active
+1366,Craftline Cookware 1366,Home & Kitchen,Cookware,Northstar,4511.26,365,Active
+1367,Everyday Co Audio 1367,Electronics,Audio,Everyday Co,7109.15,99,Active
+1368,BluePeak Accessories 1368,Fashion,Accessories,Mango Tree,1169.63,422,Active
+1369,Nova Home Storage 1369,Home & Kitchen,Storage,Paperplane,1999.83,175,Active
+1370,Cedar & Clay Skincare 1370,Beauty,Skincare,Good Earthworks,1539.16,201,Active
+1371,Pulse Computers 1371,Electronics,Computers,Nova Home,46611.51,412,Active
+1372,Urban Loom Children 1372,Books,Children,Nova Home,715.53,117,Active
+1373,Craftline Cookware 1373,Home & Kitchen,Cookware,Everyday Co,8625.87,302,Active
+1374,Urban Loom Smart Home 1374,Electronics,Smart Home,Craftline,9494.36,203,Active
+1375,Pulse Outdoor 1375,Sports & Outdoors,Outdoor,Urban Loom,14514.82,329,Active
+1376,Everyday Co Haircare 1376,Beauty,Haircare,Northstar,2458.13,472,Active
+1377,BluePeak Cookware 1377,Home & Kitchen,Cookware,Stride,6821.1,279,Active
+1378,Paperplane Smart Home 1378,Electronics,Smart Home,Craftline,8022.24,196,Active
+1379,Northstar Smart Home 1379,Electronics,Smart Home,BluePeak,3519.98,94,Active
+1380,Mango Tree Computers 1380,Electronics,Computers,Everyday Co,68813.92,224,Active
+1381,Urban Loom Storage 1381,Home & Kitchen,Storage,Stride,2264.85,451,Active
+1382,Everyday Co Audio 1382,Electronics,Audio,Stride,1658.4,37,Discontinued
+1383,Paperplane Outdoor 1383,Sports & Outdoors,Outdoor,BluePeak,2361.03,21,Active
+1384,Northstar Skincare 1384,Beauty,Skincare,Everyday Co,1383.0,367,Active
+1385,Cedar & Clay Mobile Accessories 1385,Electronics,Mobile Accessories,Craftline,1329.35,118,Active
+1386,Everyday Co Fiction 1386,Books,Fiction,Mango Tree,1158.1,289,Active
+1387,Urban Loom Cookware 1387,Home & Kitchen,Cookware,Cedar & Clay,6268.1,41,Active
+1388,Paperplane Audio 1388,Electronics,Audio,Everyday Co,7139.92,182,Active
+1389,Craftline Haircare 1389,Beauty,Haircare,Pulse,2221.2,213,Active
+1390,Northstar Storage 1390,Home & Kitchen,Storage,Craftline,2557.96,390,Active
+1391,Paperplane Children 1391,Books,Children,Everyday Co,992.84,133,Active
+1392,Pulse Footwear 1392,Fashion,Footwear,Mango Tree,9363.96,68,Active
+1393,Everyday Co Audio 1393,Electronics,Audio,Everyday Co,6287.38,357,Active
+1394,Nova Home Home Decor 1394,Home & Kitchen,Home Decor,Mango Tree,2053.29,377,Active
+1395,Northstar Fiction 1395,Books,Fiction,Stride,796.85,70,Active
+1396,Northstar Audio 1396,Electronics,Audio,Good Earthworks,3917.97,295,Active
+1397,Urban Loom Personal Care 1397,Beauty,Personal Care,Paperplane,1859.4,252,Active
+1398,Mango Tree Outdoor 1398,Sports & Outdoors,Outdoor,Mango Tree,12836.07,180,Active
+1399,Craftline Learning 1399,Books,Learning,Everyday Co,1207.73,1,Active
+1400,Everyday Co Personal Care 1400,Beauty,Personal Care,Pulse,2169.51,329,Active
+1401,BluePeak Womenswear 1401,Fashion,Womenswear,Pulse,5418.72,462,Active
+1402,Paperplane Footwear 1402,Fashion,Footwear,Stride,2717.59,426,Active
+1403,Urban Loom Children 1403,Books,Children,Everyday Co,452.92,287,Active
+1404,Paperplane Small Appliances 1404,Home & Kitchen,Small Appliances,Paperplane,9082.06,396,Active
+1405,Cedar & Clay Fitness 1405,Sports & Outdoors,Fitness,Nova Home,7674.65,31,Active
+1406,Paperplane Storage 1406,Home & Kitchen,Storage,Nova Home,1217.79,69,Active
+1407,Urban Loom Learning 1407,Books,Learning,Northstar,1272.15,418,Active
+1408,Craftline Cookware 1408,Home & Kitchen,Cookware,Paperplane,2386.18,248,Active
+1409,Craftline Smart Home 1409,Electronics,Smart Home,Northstar,3084.34,323,Discontinued
+1410,Northstar Smart Home 1410,Electronics,Smart Home,Paperplane,10426.2,368,Active
+1411,BluePeak Yoga 1411,Sports & Outdoors,Yoga,Cedar & Clay,2074.54,457,Active
+1412,Mango Tree Fitness 1412,Sports & Outdoors,Fitness,Craftline,5456.87,312,Active
+1413,BluePeak Haircare 1413,Beauty,Haircare,Stride,738.71,182,Active
+1414,Nova Home Fitness 1414,Sports & Outdoors,Fitness,Stride,9529.12,23,Active
+1415,Everyday Co Skincare 1415,Beauty,Skincare,Craftline,3273.81,289,Active
+1416,Cedar & Clay Fitness 1416,Sports & Outdoors,Fitness,Stride,1251.13,401,Active
+1417,Everyday Co Mobile Accessories 1417,Electronics,Mobile Accessories,Good Earthworks,2000.12,209,Active
+1418,Urban Loom Smart Home 1418,Electronics,Smart Home,Cedar & Clay,8470.66,23,Active
+1419,Urban Loom Home Decor 1419,Home & Kitchen,Home Decor,Urban Loom,4292.12,231,Active
+1420,Northstar Haircare 1420,Beauty,Haircare,Craftline,1307.26,349,Active
+1421,Cedar & Clay Learning 1421,Books,Learning,BluePeak,1346.33,237,Active
+1422,Urban Loom Menswear 1422,Fashion,Menswear,Urban Loom,1831.97,210,Active
+1423,Mango Tree Skincare 1423,Beauty,Skincare,Mango Tree,3353.98,222,Active
+1424,Stride Learning 1424,Books,Learning,Pulse,2065.31,365,Active
+1425,Pulse Mobile Accessories 1425,Electronics,Mobile Accessories,Craftline,4279.94,197,Active
+1426,Paperplane Fiction 1426,Books,Fiction,BluePeak,160.32,327,Active
+1427,Paperplane Yoga 1427,Sports & Outdoors,Yoga,Everyday Co,3309.26,112,Active
+1428,Nova Home Menswear 1428,Fashion,Menswear,Good Earthworks,2291.51,160,Active
+1429,Pulse Outdoor 1429,Sports & Outdoors,Outdoor,Mango Tree,8277.91,68,Active
+1430,Cedar & Clay Haircare 1430,Beauty,Haircare,Urban Loom,1429.36,455,Active
+1431,Northstar Footwear 1431,Fashion,Footwear,Nova Home,3233.9,420,Active
+1432,Good Earthworks Cookware 1432,Home & Kitchen,Cookware,Good Earthworks,8952.42,493,Active
+1433,Mango Tree Storage 1433,Home & Kitchen,Storage,Cedar & Clay,2086.49,217,Active
+1434,Urban Loom Computers 1434,Electronics,Computers,Craftline,74346.39,93,Active
+1435,Paperplane Cookware 1435,Home & Kitchen,Cookware,Mango Tree,5358.03,79,Active
+1436,Cedar & Clay Children 1436,Books,Children,Urban Loom,1102.14,252,Discontinued
+1437,Paperplane Haircare 1437,Beauty,Haircare,Cedar & Clay,2698.18,470,Active
+1438,Stride Skincare 1438,Beauty,Skincare,Nova Home,350.25,245,Active
+1439,Urban Loom Womenswear 1439,Fashion,Womenswear,Pulse,4951.32,452,Active
+1440,Mango Tree Skincare 1440,Beauty,Skincare,Pulse,3548.67,381,Active
+1441,Everyday Co Menswear 1441,Fashion,Menswear,Good Earthworks,419.94,160,Active
+1442,Mango Tree Storage 1442,Home & Kitchen,Storage,Stride,2741.36,344,Active
+1443,BluePeak Learning 1443,Books,Learning,BluePeak,1777.13,109,Active
+1444,Urban Loom Mobile Accessories 1444,Electronics,Mobile Accessories,Nova Home,351.68,471,Active
+1445,Craftline Computers 1445,Electronics,Computers,Urban Loom,5317.98,397,Active
+1446,BluePeak Home Decor 1446,Home & Kitchen,Home Decor,Northstar,4956.35,321,Active
+1447,Pulse Small Appliances 1447,Home & Kitchen,Small Appliances,Nova Home,2732.49,432,Active
+1448,Craftline Audio 1448,Electronics,Audio,Urban Loom,884.61,153,Active
+1449,Northstar Fiction 1449,Books,Fiction,Stride,644.42,243,Active
+1450,Northstar Fitness 1450,Sports & Outdoors,Fitness,Craftline,11949.8,496,Active
+1451,Nova Home Menswear 1451,Fashion,Menswear,Paperplane,1202.78,190,Active
+1452,Good Earthworks Smart Home 1452,Electronics,Smart Home,Urban Loom,9028.35,92,Discontinued
+1453,Craftline Footwear 1453,Fashion,Footwear,Nova Home,2375.62,121,Active
+1454,Stride Outdoor 1454,Sports & Outdoors,Outdoor,Urban Loom,8776.43,471,Active
+1455,Mango Tree Haircare 1455,Beauty,Haircare,Nova Home,261.35,319,Active
+1456,Good Earthworks Footwear 1456,Fashion,Footwear,Northstar,6843.78,470,Active
+1457,Good Earthworks Outdoor 1457,Sports & Outdoors,Outdoor,Everyday Co,11604.64,175,Active
+1458,Good Earthworks Outdoor 1458,Sports & Outdoors,Outdoor,Northstar,15639.82,357,Active
+1459,Craftline Personal Care 1459,Beauty,Personal Care,Northstar,1720.81,426,Active
+1460,Craftline Outdoor 1460,Sports & Outdoors,Outdoor,Good Earthworks,15023.21,367,Active
+1461,BluePeak Smart Home 1461,Electronics,Smart Home,Pulse,8077.4,437,Active
+1462,Nova Home Womenswear 1462,Fashion,Womenswear,Stride,3804.89,262,Active
+1463,BluePeak Learning 1463,Books,Learning,Nova Home,1921.49,93,Active
+1464,Craftline Fitness 1464,Sports & Outdoors,Fitness,Everyday Co,7303.14,230,Active
+1465,Northstar Haircare 1465,Beauty,Haircare,Cedar & Clay,2431.79,91,Active
+1466,Mango Tree Womenswear 1466,Fashion,Womenswear,Mango Tree,3304.19,260,Active
+1467,Paperplane Small Appliances 1467,Home & Kitchen,Small Appliances,BluePeak,2208.5,45,Active
+1468,Cedar & Clay Accessories 1468,Fashion,Accessories,Pulse,3305.49,185,Active
+1469,Good Earthworks Fiction 1469,Books,Fiction,Urban Loom,196.53,227,Active
+1470,Northstar Accessories 1470,Fashion,Accessories,Pulse,2015.97,401,Active
+1471,Stride Footwear 1471,Fashion,Footwear,Northstar,7960.13,434,Active
+1472,Nova Home Accessories 1472,Fashion,Accessories,Urban Loom,459.76,234,Active
+1473,Nova Home Home Decor 1473,Home & Kitchen,Home Decor,Paperplane,4969.15,161,Active
+1474,Everyday Co Learning 1474,Books,Learning,Urban Loom,635.61,316,Active
+1475,Craftline Outdoor 1475,Sports & Outdoors,Outdoor,Paperplane,17785.11,117,Active
+1476,Nova Home Mobile Accessories 1476,Electronics,Mobile Accessories,Nova Home,609.9,104,Active
+1477,Paperplane Learning 1477,Books,Learning,Northstar,438.8,475,Active
+1478,Nova Home Haircare 1478,Beauty,Haircare,Mango Tree,2729.42,253,Active
+1479,Stride Fitness 1479,Sports & Outdoors,Fitness,Mango Tree,2502.48,322,Active
+1480,Northstar Fitness 1480,Sports & Outdoors,Fitness,Stride,11014.51,414,Active
+1481,Cedar & Clay Learning 1481,Books,Learning,Northstar,187.8,130,Active
+1482,Good Earthworks Womenswear 1482,Fashion,Womenswear,Paperplane,5638.41,205,Active
+1483,Urban Loom Computers 1483,Electronics,Computers,Nova Home,41263.63,48,Active
+1484,Pulse Audio 1484,Electronics,Audio,Urban Loom,10366.92,471,Active
+1485,Northstar Womenswear 1485,Fashion,Womenswear,Urban Loom,1064.8,474,Active
+1486,Mango Tree Womenswear 1486,Fashion,Womenswear,Paperplane,5548.24,175,Discontinued
+1487,Good Earthworks Skincare 1487,Beauty,Skincare,Cedar & Clay,2798.36,159,Active
+1488,Mango Tree Haircare 1488,Beauty,Haircare,Urban Loom,2068.7,137,Active
+1489,Northstar Womenswear 1489,Fashion,Womenswear,Pulse,5868.29,229,Active
+1490,Northstar Haircare 1490,Beauty,Haircare,Mango Tree,2116.33,32,Active
+1491,Everyday Co Skincare 1491,Beauty,Skincare,Pulse,2678.4,174,Active
+1492,Cedar & Clay Womenswear 1492,Fashion,Womenswear,Stride,8853.92,392,Active
+1493,Stride Outdoor 1493,Sports & Outdoors,Outdoor,Everyday Co,9757.11,496,Active
+1494,BluePeak Small Appliances 1494,Home & Kitchen,Small Appliances,Pulse,7691.29,43,Active
+1495,Everyday Co Footwear 1495,Fashion,Footwear,Urban Loom,1498.59,388,Active
+1496,Paperplane Children 1496,Books,Children,Stride,1014.59,254,Active
+1497,Pulse Menswear 1497,Fashion,Menswear,Mango Tree,4835.91,148,Active
+1498,BluePeak Skincare 1498,Beauty,Skincare,Pulse,1945.31,389,Active
+1499,Nova Home Fitness 1499,Sports & Outdoors,Fitness,Stride,6721.78,464,Active
+1500,Good Earthworks Skincare 1500,Beauty,Skincare,Everyday Co,2642.84,0,Active
